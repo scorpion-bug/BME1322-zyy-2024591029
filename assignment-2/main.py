@@ -98,8 +98,8 @@ def save_network_diagram(path):
     plt.close(fig)
 
 
-def save_misclassified_examples(X, y_true, y_pred, cm, path):
-    """Save three representative errors from the most confused digit pairs."""
+def save_misclassified_examples(X, y_true, y_pred, cm, path, model_name, ink_threshold):
+    """Save three representative errors from one model's most confused pairs."""
     try:
         import matplotlib.pyplot as plt
     except ImportError:
@@ -118,7 +118,7 @@ def save_misclassified_examples(X, y_true, y_pred, cm, path):
         if pair in seen_pairs:
             continue
         candidates = np.flatnonzero((y_true == actual) & (y_pred == predicted))
-        ink = (X[candidates] > 32).sum(axis=1)
+        ink = (X[candidates] > ink_threshold).sum(axis=1)
         index = int(candidates[np.argsort(ink)[len(candidates) // 2]])
         selected.append((int(actual), int(predicted), index, int(errors[actual, predicted])))
         seen_pairs.add(pair)
@@ -131,11 +131,12 @@ def save_misclassified_examples(X, y_true, y_pred, cm, path):
         ax.imshow(X[index].reshape(28, 28), cmap="gray", vmin=0, vmax=255)
         ax.set_title(f"True {actual} / Pred {predicted}\nTest index {index}")
         ax.axis("off")
-    fig.suptitle("Bayesian Network: representative errors", y=0.98)
+    fig.suptitle(f"{model_name}: representative errors", y=0.98)
     fig.tight_layout(rect=(0, 0, 1, 0.84))
     fig.savefig(path, dpi=180)
     plt.close(fig)
-    print("Misclassified examples (true, predicted, test index, pair count):", selected)
+    print(f"{model_name} misclassified examples "
+          "(true, predicted, test index, pair count):", selected)
 
 
 def main():
@@ -165,11 +166,11 @@ def main():
                        fmt="%d", delimiter=",")
             save_confusion_matrix(cm, f"{name} Confusion Matrix",
                                   figures_dir / f"{safe_name}_confusion_matrix.png")
-            if name == "Bayesian Network":
-                save_misclassified_examples(
-                    X_test, y_test, pred, cm,
-                    figures_dir / "bayesian_network_misclassified_examples.png",
-                )
+            save_misclassified_examples(
+                X_test, y_test, pred, cm,
+                figures_dir / f"{safe_name}_misclassified_examples.png",
+                name, 0 if name == "Naive Bayes" else 32,
+            )
         except PermissionError:
             print("无法写入 figures/，已保留终端中的评估结果。")
 
