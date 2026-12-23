@@ -1,0 +1,2 @@
+﻿hits,predicted,gold,precision,recall,f1,macro_f1,graph_tokens,graph_seconds
+32,80,60,0.4,0.5333333333333333,0.45714285714285713,0.45714285714285713,93118,39.838

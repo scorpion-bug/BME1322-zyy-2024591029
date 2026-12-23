@@ -1,0 +1,10 @@
+{
+  "source": "20261223-023939-477841",
+  "budget": 8.15,
+  "variants": [
+    "retrieval",
+    "graph"
+  ],
+  "seed": "same round baseline and terms only",
+  "script": "253a9564e1cb2a36a5dba12028f72ae0724d3224452528b47d369254dbc2948d"
+}

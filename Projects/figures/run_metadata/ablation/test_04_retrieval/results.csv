@@ -1,0 +1,3 @@
+﻿method,n,tp,fp,fn,abstain,failed,coverage,precision,recall,f1,calls,tokens,avg_seconds,tn,accuracy,type_accuracy,abstain_rate,invalid_rate,located,any_ref,all_ref,human_n,matched_support,tokens_per_case
+baseline,40.0,18.0,0.0,3.0,0.0,1.0,0.975,1.0,0.8571428571428571,0.9230769230769231,40.0,773221.0,0.685625,19.0,0.925,0.5714285714285714,0.0,0.025,1.0,0.95,0.875,12.0,0.9166666666666666,19330.525
+agent,40.0,13.0,0.0,8.0,9.0,0.0,0.775,1.0,0.6190476190476191,0.7647058823529411,64.0,90831.0,0.86695,17.0,0.75,0.47619047619047616,0.225,0.0,1.0,0.75,0.6,2.0,1.0,2270.775

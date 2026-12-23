@@ -1,0 +1,99 @@
+{
+  "jobs": [
+    [
+      "dev",
+      1,
+      "full"
+    ],
+    [
+      "test",
+      1,
+      "full"
+    ],
+    [
+      "test",
+      2,
+      "full"
+    ],
+    [
+      "test",
+      3,
+      "full"
+    ],
+    [
+      "test",
+      4,
+      "full"
+    ],
+    [
+      "test",
+      5,
+      "full"
+    ]
+  ],
+  "hashes": {
+    "experiments\\audit.py": "793c7a02c866d3f5e0fb2a5f218f461448c653140df2337b37910f298b174ff6",
+    "experiments\\auto_evidence.py": "16fb791760993c0e6a08c225c405431d192bd3a5bfcea7382a3cdb42ca1a6d13",
+    "experiments\\experiment.py": "eb7b8334b176922fe558f0a22e95a90d34c8804735160b374f71ae18462b7f3a",
+    "experiments\\main.py": "56ee35dd3db1bebcaaaee69ec005badd559eb9dd9c8add99746a0fe3098bdd69",
+    "experiments\\metrics.py": "784d09f06aa17089f051f47fbbc2d955273263c6e2d9c90e628176c8f2be4abb",
+    "experiments\\semantic_index.py": "b5d4e3b12db215df5b9f25e5c3ba4a6d9af6f8817bd6a49215d5a15241a5c951",
+    "experiments\\runner.cjs": "e899472c8cb78f26bd22e492ee5c2005bd25b8088e0aabe4f2b86945f0ed119a",
+    "experiments\\node.exe": "c6335d08331c23d68b9f2b18adb102002d76ef150b47248e954c507e0d033664",
+    "semantic\\model_quantized.onnx": "f80102d3f2a1229f387d3c81909990d8945513e347b0eab049f7de3c6f98c193",
+    "semantic\\tokenizer.json": "0b44a9d7b51c3c62626640cda0e2c2f70fdacdc25bbbd68038369d14ebdf4c39",
+    "semantic\\local_e5.py": "1e6fc284c1a72b9408e70307160458722417f88042b68473e77d4b51d4b0b59d",
+    "paper-tools\\paper.py": "b229e79135e64b05fda2066ebfd5a03423169e13b8518b8a8ecc3cfe7b534d11",
+    "chrome\\content\\zotero\\paperLibrary.js": "1ff3cce31e8072392c022e81c775511eadcaa15e57e3085eb45dbf88c339516a",
+    "chrome\\content\\zotero\\paperCoach.js": "63ae599183b94d4af4db66fd69608272161c1a630b514b099cf3d9a879c1853f",
+    "人工审核记录与修订参考标签\\文件校验清单.csv": "1836f1be1eecb556c8d8cead6be8ab8721f9b0aced0e8bf79b5100b0e5070f25",
+    "人工审核记录与修订参考标签\\01_人工首审\\dev_blind.csv": "252edc7f6caae5c28ea9b70642461e84a6c84a3760a47572f8125dc42ca2eb86",
+    "人工审核记录与修订参考标签\\01_人工首审\\test_blind.csv": "016a27b01780346017f32878c096d1de21b3fb5053d4118eab4d4a623205aed1",
+    "人工审核记录与修订参考标签\\01_人工首审\\进度备份.json": "912b92d470f05d5b2382c58271b768ca870d3d5d309556e9fcc0ac2db7140595",
+    "人工审核记录与修订参考标签\\01_人工首审\\逐题中英对照_含审核.csv": "592055ce5d12e78d69626c4f0b0b6ca2ba48d06dee088e4d6e0a9018f15479e8",
+    "人工审核记录与修订参考标签\\01_人工首审\\阶段备份\\进度备份_2026-12-20 (1).json": "090803b4d6d901790840d60eddc8ad8b2ea4b89133a3006825a5c002831171f4",
+    "人工审核记录与修订参考标签\\01_人工首审\\阶段备份\\进度备份_2026-12-20 (2).json": "1fc785fd04d8df18bb55c4f3bb6aa7ac425976189bdf5ec24f5d6e713bad88aa",
+    "人工审核记录与修订参考标签\\01_人工首审\\阶段备份\\进度备份_2026-12-20.json": "6959cb5d0ba0b32dc725714b5f1bae75c8d8464aa0ce198bb977136fefbd6d5d",
+    "人工审核记录与修订参考标签\\05_当前参考标签\\80题与AB双审关联.csv": "50c68c41dbbfacecb41e8c100a46487f1c3389d052453d08bfb826b170c20a92",
+    "人工审核记录与修订参考标签\\05_当前参考标签\\80题标签沿革.csv": "ad7bfb67997f8ffb0464b4979f4adf589f4b0e33c21e2db374d2c16baa12875b",
+    "人工审核记录与修订参考标签\\05_当前参考标签\\dev_gold.csv": "d49642c0da69ccba9d05db189e2d244c2ca5d8a803f3b93fe49c186fca291e93",
+    "人工审核记录与修订参考标签\\05_当前参考标签\\evidence.csv": "4670b87a37bad2138bbe5da12c0c014ebd5393537a5169827a1088f309a4ac89",
+    "人工审核记录与修订参考标签\\05_当前参考标签\\terms_final.csv": "f741303fd99421a4c3e15d0f540991904cf7a3a23a7a1ef88543491fd89e5a0c",
+    "人工审核记录与修订参考标签\\05_当前参考标签\\test_gold.csv": "26cd2ddb4d23dba3d95c03d97fe9da121588840f48856c816b82dd31df689f7d",
+    "人工审核记录与修订参考标签\\06_标签来源与历史对照\\19题复核候选_未签署.csv": "79b7b9e19eb324ee1a634a44910f98174d7ad58281eed113ed47e3087d13ee14",
+    "人工审核记录与修订参考标签\\06_标签来源与历史对照\\三方核验候选_非人工终稿\\开发集候选答案.csv": "6200a2ddf3c2a0e73f5d661b27a7d9c47a53d5a72c402205649a378b699be69a",
+    "人工审核记录与修订参考标签\\06_标签来源与历史对照\\三方核验候选_非人工终稿\\开发集待裁决.csv": "dd4fd7f9fdfd33622de475fcc405d38b60e6be17f3ccf3d0b76c2d54b782c685",
+    "人工审核记录与修订参考标签\\06_标签来源与历史对照\\三方核验候选_非人工终稿\\测试集候选答案.csv": "897512fde01ec35908b787e20b509bbe604417c6af01c8d16c6c845607385c7a",
+    "人工审核记录与修订参考标签\\06_标签来源与历史对照\\三方核验候选_非人工终稿\\测试集待裁决.csv": "cc78857c550db23b504274eee5397b75d721dad65138f3e97cda9124de123f0c",
+    "人工审核记录与修订参考标签\\06_标签来源与历史对照\\早期草案\\dev_gold.csv": "fb29fe1585b035974c582a7c0feb37f7ab4b6ffa12fecca5705b5184c365ccf8",
+    "人工审核记录与修订参考标签\\06_标签来源与历史对照\\早期草案\\test_gold.csv": "b9eac201feeb56d010ee98e1cd29b8b104027e2e879f1efbe8e6f85639705ecd",
+    "人工审核记录与修订参考标签\\06_标签来源与历史对照\\裁定前\\dev_gold.csv": "62f60490f417c53dac1306d6ab7e108ee5ae59a2df2e5603f18aa2ddfde02b1a",
+    "人工审核记录与修订参考标签\\06_标签来源与历史对照\\裁定前\\test_gold.csv": "f8cc37acffcfa769ababb1e7ccf7439faf036c268ab76b957e7a5a5de9589d24",
+    "人工审核记录与修订参考标签\\人工反馈档案.csv": "e49613c2dcdb97a032086a70d7f53e11cecccc570281534d85b683e63f98080d",
+    "人工审核记录与修订参考标签\\先读我.md": "a022f4ed6d5ebad112d254e0193e3635c83d5a0f0547a01ea30e26ae37a228e8",
+    "课程论文\\P01.pdf": "c4dfab91df74cc2542c9612e7f4145c62c3d13757478f5c8b4ce41c623105751",
+    "课程论文\\P02.pdf": "8c87fd6c6ed7d1c8409a45995fd4b5193747f59651d8bba9897e8a607f43113d",
+    "课程论文\\P03.pdf": "d78bdb87423fadee833f34a1406ad80fbb60b576f11640134157bc556f99a5b2",
+    "课程论文\\P04.pdf": "1d5bbe6b0c19218175a554acc725264f51aeb70e1de147b3247ab91c9203a9cc",
+    "课程论文\\P05.pdf": "69dbfc5eb38e8bb1f9e1611c826e8361b81488bc1a1a97835cd585375d3cd49b",
+    "课程论文\\P06.pdf": "0bb5cb3da77a922ab66cada59e4f83dd009d08f7c3258731930296e5c796dfb2",
+    "课程论文\\P07.pdf": "f99c621209684a20937c832657ada420fbb896a2c030c641bbc35eba26bb9cff",
+    "课程论文\\P08.pdf": "9fb57055e9a2ef9b28238d9f00fe8735af9ad3f2b96f34d75a2db99f608d86f1",
+    "课程论文\\P09.pdf": "e049e01d85c926fa852da56fdfac48bbe53bf79ad6301c00996c93ebc9a51cf6",
+    "课程论文\\P10.pdf": "6d89b59391f08be3fdb1050a5ac4ac0661f067360df72147175d7752326031d8",
+    "课程论文\\P11.pdf": "85ea5dd2959361253083286c306e55bc2dbf1fb12f081d382d9e0bc3cd70f5e9",
+    "课程论文\\P12.pdf": "41e6e9fd0ad229f88330932d1dd51e98fc6fff8026e77853737667c6cd56ddcf",
+    "课程论文\\P13.pdf": "be9be62653fc7305851159ae75693ec65276194e8cf156ddc3ea5bc6f18706da",
+    "课程论文\\P14.pdf": "4828a0627fce95e3b5f09b2e3e1a18505ab423f00d03dd3fc07aa9c18874a39d",
+    "课程论文\\P15.pdf": "7ae9c35811713f996f8fe1cbc10cbe3d13bf863309ae6d48c4c118865c79c661",
+    "课程论文\\P16.pdf": "f1711011ca148179ff851f32bcbeb5394a7046bc7c29956e4d67b8c04d6ba4a3",
+    "课程论文\\P17.pdf": "bbf0bf655469f6303240fdfb331cfe88f99fab25ba9c2eb1800c1534bb170cc2",
+    "课程论文\\P18.pdf": "d60cd8a6eb671f9dc58a5c584d05c3196bb30339c47db2b35c8725aaf1e56661",
+    "课程论文\\P19.pdf": "db41e60042c237d8402376cad32846c704d777d3c60dcf2dc2e2119a186935c6",
+    "课程论文\\P20.pdf": "bad5e4498cd878a7df2bc50c8a5651116e38958d7aa3877698ded9018b702e8a"
+  },
+  "live": true,
+  "model": "deepseek-flash",
+  "python": "3.13.12 (tags/v3.13.12:1cbe481, Feb  3 2026, 18:22:25) [MSC v.1944 64 bit (AMD64)]",
+  "node": "v24.17.0"
+}

@@ -1,0 +1,23 @@
+{
+  "version": "local-source-sha256",
+  "variant": "full",
+  "reuse_baseline": false,
+  "reuse_graph": false,
+  "split": "dev",
+  "n": 40,
+  "model": "deepseek-flash",
+  "live": true,
+  "temperature": 0,
+  "thinking": "disabled",
+  "input_sha256": "c5dd98ff6e14e6fc4c30b7346de7b7715f86c4bb22f9ff85af68757e4ec4a504",
+  "node": "v24.17.0",
+  "files": {
+    "runner.cjs": "e899472c8cb78f26bd22e492ee5c2005bd25b8088e0aabe4f2b86945f0ed119a",
+    "experiment.py": "eb7b8334b176922fe558f0a22e95a90d34c8804735160b374f71ae18462b7f3a",
+    "paper.py": "b229e79135e64b05fda2066ebfd5a03423169e13b8518b8a8ecc3cfe7b534d11",
+    "local_e5.py": "1e6fc284c1a72b9408e70307160458722417f88042b68473e77d4b51d4b0b59d",
+    "semantic_index.py": "b5d4e3b12db215df5b9f25e5c3ba4a6d9af6f8817bd6a49215d5a15241a5c951",
+    "paperCoach.js": "63ae599183b94d4af4db66fd69608272161c1a630b514b099cf3d9a879c1853f",
+    "paperLibrary.js": "1ff3cce31e8072392c022e81c775511eadcaa15e57e3085eb45dbf88c339516a"
+  }
+}
