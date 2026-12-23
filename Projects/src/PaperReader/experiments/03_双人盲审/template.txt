@@ -1,0 +1,63 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PaperReader · 评审 __ROLE__</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f4;color:#193437;font:16px/1.7 system-ui,"Microsoft Yahei",sans-serif}header{background:#10373b;color:white}main,.bar{max-width:1240px;margin:auto;padding:18px 24px}.bar,nav,.line{display:flex;align-items:center;gap:10px;flex-wrap:wrap}b.brand{font-size:21px;letter-spacing:.3px}.sp{flex:1}.tag{background:#dbefe7;color:#16554c;border-radius:6px;padding:3px 10px;font-size:14px}button,select,input,textarea{font:inherit;border:1px solid #c9d8d4;border-radius:8px;padding:7px 12px;background:white;color:inherit;max-width:100%}button,select{cursor:pointer}button:hover{border-color:#178273;box-shadow:0 2px 6px #112a2417}button:disabled{opacity:.45;cursor:default}header button{color:#d9eeeb;background:transparent;border-color:#577577;font-size:14px}.primary,button[aria-pressed=true]{background:#096859;color:white;border-color:#096859}button.no[aria-pressed=true]{background:#a93c2f;border-color:#a93c2f}button.wait[aria-pressed=true]{background:#905914;border-color:#905914}progress{width:100%;accent-color:#108274;height:10px}nav{margin:16px 0}.grid{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(300px,1fr);gap:18px}article,aside{min-width:0}section{background:white;border:1px solid #dce5e1;border-radius:14px;padding:20px 24px;margin-bottom:14px}h1{font-size:21px;line-height:1.55;margin:6px 0 14px}h2{font-size:14px;letter-spacing:.05em;color:#427269;margin:0 0 8px}p{margin:6px 0 12px;white-space:pre-wrap}blockquote{padding:12px 16px;margin:0;background:#f2f7f5;border-left:3px solid #68a994}small,summary{font-size:14px;color:#506966}summary{cursor:pointer}a{color:#07675b;font-weight:600}figure{margin:12px 0;border-top:1px solid #e4ebe7;padding-top:12px}figure p{font:18px/1.6 Georgia,serif;overflow-wrap:anywhere}textarea{width:100%;resize:vertical;min-height:100px}.choices{display:grid;gap:8px;margin:14px 0}.choices button{text-align:left;padding:10px 14px}aside section{position:sticky;top:12px}#state{color:#427269;font-size:14px}#alert{background:#fff0cf;padding:10px}#note{margin:8px 0}#jump{width:88px}details{margin-top:12px}#nextOpen{width:100%}button:focus-visible{outline:3px solid #60b3ab}@media(max-width:800px){.grid{display:block}main,.bar,section{padding:14px}aside section{position:static}}
+</style>
+<header><div class="bar"><b class="brand">PaperReader</b> 证据盲审 <span class="tag">评审 __ROLE__</span><span class="sp"></span><button id="restore">恢复进度</button><input type="file" id="file" hidden accept=".json"><button id="backup">备份 JSON</button><button id="export">导出评分 CSV</button></div></header>
+<main><div id="alert" hidden></div><div class="line"><strong id="count"></strong><span class="sp"></span><span id="state" role="status"></span></div><progress max="153" value="0" id="progress"></progress>
+<nav><button id="prev">← 上一条</button><button id="next">下一条 →</button><select id="filter" aria-label="按评价筛选"><option value="all">全部反馈</option><option value="">未评价</option><option value="?">待裁决</option><option value="1">支持</option><option value="0">不支持</option></select><span class="sp"></span><label>跳转 <input type="number" id="jump" min="1" max="153"></label><button id="go">前往</button></nav>
+<div class="grid"><article><section><div class="line"><span class="tag" id="code"></span><small id="paper"></small></div><h1 id="question"></h1><h2>学生复述</h2><blockquote id="claim"></blockquote></section>
+<section><h2>模型判断与解释</h2><b id="label"></b><p id="reason"></p><h2>模型所引原文</h2><div id="quotes"></div><details id="ref"><summary>查看已签署的参考答案</summary><p id="answer"></p></details></section></article>
+<aside><section><h2>证据评价</h2><strong>所引原文能否充分支持模型的判断和解释？</strong><p><small>请核对关键条件、数字及因果关系。判断正确但引文不足，仍选“不支持”。</small></p>
+<div class="choices"><button data-v="1">1　支持 · 关键说法均有依据</button><button data-v="0" class="no">2　不支持 · 依据不足或矛盾</button><button data-v="?" class="wait">3　待裁决 · 存在争议</button></div>
+<label for="note">理由或备注</label><textarea id="note" placeholder="建议写明页码和具体依据，尤其是不支持或待裁决时。"></textarea>
+<div class="line"><small id="current"></small><span class="sp"></span><button id="clear">撤回本条</button></div><br><button id="nextOpen" class="primary">下一条未评价 ↓</button>
+<details><summary>使用与保存说明</summary><small>数字键 1 / 2 / 3 评分，左右键翻页。选择后立即尝试保存到本浏览器。换电脑、移动文件或清理浏览器前请备份 JSON。全部完成后导出 CSV 交给项目负责人。页码链接需保留原目录结构。</small></details></section></aside></div></main>
+<script>
+const rows=__DATA__,role='__ROLE__',stamp='__STAMP__',key='PaperReader.review.'+role+'.'+stamp;
+const $=id=>document.getElementById(id), names={'':'未评价','1':'支持','0':'不支持','?':'待裁决'},buttons=[...document.querySelectorAll('[data-v]')];
+let pos=0, marks=rows.map(()=>({v:'',note:'',time:''})),locked=false;
+function warn(s){$('alert').hidden=false;$('alert').textContent=s}
+function valid(b){return b&&b.role===role&&b.stamp===stamp&&Number.isInteger(b.pos)&&b.pos>=0&&b.pos<rows.length&&Array.isArray(b.marks)&&b.marks.length===rows.length&&b.marks.every(x=>x&&['','0','1','?'].includes(x.v)&&typeof x.note==='string'&&typeof x.time==='string')}
+function snapshot(){return {role,stamp,pos,marks}}
+try{const s=localStorage.getItem(key);if(s){const b=JSON.parse(s);if(!valid(b))throw Error();pos=b.pos;marks=b.marks}}catch{locked=true;warn('本地存储不可用或原进度异常，请使用 JSON 备份与恢复。')}
+function save(){try{if(locked)throw Error();localStorage.setItem(key,JSON.stringify(snapshot()));$('state').textContent='已保存至本机 · '+new Date().toLocaleTimeString()}catch{warn('浏览器未保存进度，请及时备份 JSON。')}}
+function update(){
+ const n=marks.filter(x=>x.v).length,t=marks.filter(x=>x.v==='?').length;
+ $('count').textContent='已评价 '+n+' / '+rows.length+'　待裁决 '+t+'　剩余 '+(rows.length-n);
+ $('progress').value=n;$('current').textContent='当前 · '+names[marks[pos].v];
+ buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.v===marks[pos].v)));
+ $('nextOpen').disabled=n===rows.length;$('nextOpen').textContent=n===rows.length?'本轮已完成，请导出评分':'下一条未评价 ↓'
+}
+function render(){
+ const r=rows[pos];$('jump').value=pos+1;
+ for(const [id,v] of Object.entries({code:r.id,paper:r.pid,question:r.q,claim:r.claim,label:r.label,reason:r.reason,answer:r.ref}))$(id).textContent=v;
+ $('ref').open=false;$('quotes').replaceChildren();
+ for(const [page,text] of r.quotes){
+ const f=document.createElement('figure'),a=document.createElement('a'),p=document.createElement('p');
+ a.href='../../课程论文/'+r.pid+'.pdf#page='+page;a.target='_blank';a.rel='noopener';a.textContent='第 '+page+' 页 ↗';p.textContent=text;f.append(a,p);$('quotes').append(f)}
+ $('note').value=marks[pos].note;update()
+}
+function jump(i){pos=i;render();save();window.scrollTo(0,0)}
+function move(step,filter=$('filter').value){
+ for(let i=1;i<=rows.length;i++){const j=(pos+step*i+rows.length)%rows.length;if(filter==='all'||marks[j].v===filter){jump(j);return}}
+ $('filter').value='all';alert('该分类暂无记录，已切回全部。')
+}
+function edit(v){marks[pos]={v,note:$('note').value,time:new Date().toISOString()};update();save()}
+buttons.forEach(b=>b.onclick=()=>edit(b.dataset.v));$('note').oninput=()=>edit(marks[pos].v);
+$('clear').onclick=()=>edit('');$('prev').onclick=()=>move(-1);$('next').onclick=()=>move(1);
+$('nextOpen').onclick=()=>{$('filter').value='all';move(1,'')};
+$('filter').onchange=()=>{if($('filter').value!=='all'&&$('filter').value!==marks[pos].v)move(1)};
+$('go').onclick=()=>{const i=Number($('jump').value);if(Number.isInteger(i)&&i>=1&&i<=rows.length){$('filter').value='all';jump(i-1)}else alert('请输入 1 至 153')};
+document.onkeydown=e=>{if(e.ctrlKey||e.metaKey||e.altKey||e.repeat)return;if(e.target===$('jump')&&e.key==='Enter')$('go').click();if(['TEXTAREA','INPUT','SELECT'].includes(e.target.tagName))return;
+ if(['1','2','3'].includes(e.key))buttons[Number(e.key)-1].click();if(e.key==='ArrowRight')move(1);if(e.key==='ArrowLeft')move(-1)};
+function download(text,ext){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type:ext==='json'?'application/json':'text/csv;charset=utf-8'}));a.download='PaperReader-'+role+'-'+marks.filter(x=>x.v).length+'-'+Date.now()+'.'+ext;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000)}
+$('backup').onclick=()=>download(JSON.stringify(snapshot()),'json');
+$('restore').onclick=()=>$('file').click();
+$('file').onchange=async e=>{try{const f=e.target.files[0];if(!f)return;const b=JSON.parse(await f.text());if(!valid(b))throw Error();if(!confirm('备份含 '+b.marks.filter(x=>x.v).length+' 条评价。替换本页当前进度？'))return;marks=b.marks;locked=false;$('alert').hidden=true;$('filter').value='all';jump(b.pos)}catch{alert('文件无效或评审身份、批次不一致，未导入。')}finally{e.target.value=''}};
+function csv(){
+ const q=s=>'"'+String(s).replace(/^[\s]*[=+@-]/,"'$&").replace(/"/g,'""')+'"';
+ return '\uFEFF'+[['评审','版本','盲号','评分','评价','理由','修改时间UTC'],...rows.map((r,i)=>[role,stamp,r.id,marks[i].v,names[marks[i].v],marks[i].note,marks[i].time])].map(row=>row.map(q).join(',')).join('\r\n')
+}
+$('export').onclick=()=>{if(marks.some(x=>!x.v)&&!confirm('尚未全部完成，仍要导出包含空白评分的 CSV 吗？'))return;download(csv(),'csv')};
+render()
+</script></html>

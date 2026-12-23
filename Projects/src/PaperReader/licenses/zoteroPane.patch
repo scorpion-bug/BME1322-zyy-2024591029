@@ -1,0 +1,39 @@
+diff --git a/chrome/content/zotero/zoteroPane.xhtml b/chrome/content/zotero/zoteroPane.xhtml
+--- a/chrome/content/zotero/zoteroPane.xhtml
++++ b/chrome/content/zotero/zoteroPane.xhtml
+@@ -31,6 +31,7 @@
+ <?xml-stylesheet href="chrome://zotero-platform/content/overlay.css" type="text/css"?>
+ <?xml-stylesheet href="chrome://zotero-platform-version/content/style.css"?>
+ <?xml-stylesheet href="chrome://zotero-platform/content/zotero.css"?>
++<?xml-stylesheet href="chrome://zotero/content/paperLibrary.css" type="text/css"?>
+ 
+ <!DOCTYPE window [
+ 	<!ENTITY % standaloneDTD SYSTEM "chrome://zotero/locale/standalone.dtd" > %standaloneDTD;
+@@ -88,6 +89,8 @@
+ 		Services.scriptloader.loadSubScript("chrome://zotero/content/locateMenu.js", this);
+ 		Services.scriptloader.loadSubScript("chrome://zotero/content/menuAccessKey.js", this);
+ 		Services.scriptloader.loadSubScript("chrome://zotero/content/containers/tagSelectorContainer.js", this);
++		Services.scriptloader.loadSubScript("chrome://zotero/content/paperCoach.js", this);
++        Services.scriptloader.loadSubScript("chrome://zotero/content/paperLibrary.js", this);
+ 	</script>
+ 	
+ 	<commandset id="mainCommandSet">
+@@ -939,6 +942,18 @@
+ 		</hbox>
+ 	</hbox>
+ 	
++	<html:header id="paper-library-bar">
++		<html:h1>论文文献库</html:h1>
++		<html:nav aria-label="文献操作">
++			<html:button type="button" id="paper-import">导入文件</html:button>
++			<html:button type="button" id="paper-oa" title="通过 Unpaywall 查找开放 PDF">DOI 全文</html:button>
++			<html:button type="button" id="paper-identifier">标识符</html:button>
++			<html:button type="button" id="paper-collection">新建分类</html:button>
++			<html:button type="button" id="paper-connector">网页采集</html:button>
++			<html:button type="button" id="paper-translate">划词翻译</html:button>
++		</html:nav>
++	</html:header>
++
+ 	<tooltip id="dynamic-tooltip" onpopupshowing="ZoteroPane.setDynamicTooltip(event)"></tooltip>
+ 	<!-- Global popupset for all context menus -->
+ 	<popupset>

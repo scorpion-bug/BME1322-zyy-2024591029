@@ -1,0 +1,15 @@
+7371c34cab8819b44df8d2ca8aaa1c914ea95b1e
+
+160000 commit 2e78b1010ad49b4dde70ec9f0094b34a7b6f8965	app/modules/zotero-libreoffice-integration
+160000 commit c0065db1ac3d811c8f69cdcaa1b7241524562ec5	app/modules/zotero-word-for-mac-integration
+160000 commit d35757038a4bbb323a706ab6dc6b69c1c94c3dc7	app/modules/zotero-word-for-windows-integration
+160000 commit 8bef426f89f38c0789223c50e53ec2197bc50bb3	chrome/content/zotero/locale/csl
+160000 commit bea5b9afc1cc424f066c38e77a42ddbef152070f	chrome/content/zotero/xpcom/translate
+160000 commit 0cb70fd48b6849cf23ddab866b5c2bd315bc274a	chrome/content/zotero/xpcom/utilities
+160000 commit a8bab24c82a41435f125a17a4865951b74518117	document-worker
+160000 commit a17b7c5fdb78309fc5ffa2408f148cbe7cfdff8e	note-editor
+160000 commit 09af7187f0b219cec3e32f5fec56f77269a44b67	reader
+160000 commit 0bca0227851348ef9bbaec780e88deb32b1cc03d	resource/SingleFile
+160000 commit b86c79b56479cadac3288e1f122cf34ef04e8809	resource/schema/global
+160000 commit 17a34cd4e366c2778c2c0db832fc34180f10efd7	styles
+160000 commit 8fdb26b68c732b5810ffb037304c99e68aadd62b	translators

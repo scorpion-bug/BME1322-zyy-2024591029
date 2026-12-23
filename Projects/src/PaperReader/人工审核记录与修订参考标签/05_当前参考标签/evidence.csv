@@ -1,0 +1,226 @@
+﻿paper_id,split,item_id,order,page,quote,section,签署状态
+P01,dev,P01-T01,1,1,The chest X-ray (CXR) is the most readily available and common imaging modality for the assessment of pneumonia.,Abstract,人工已经全部签署
+P01,dev,P01-T02,1,11,"Furthermore, the probability score change on FU CXR can represent the clinical course of the pneumonia.",Discussion,人工已经全部签署
+P01,dev,P01-T03,1,4,DenseNet has a structure in which some layers are bundled into dense blocks and then the dense blocks are repeated.,Materials and methods,人工已经全部签署
+P01,dev,P01-T04,1,7,"Therefore, in this study, the optimal ensemble model combination was found by combining each model.",Results,人工已经全部签署
+P01,dev,P01-T05,1,4,Lung Finder sets the lung area as the region of interest (ROI) in the CXR data using the lung segmented image.,Materials and methods,人工已经全部签署
+P01,dev,P01-T06,1,8,"Abbreviations: AUC, area under the receiver operating characteristic curve.",Results,人工已经全部签署
+P01,dev,P01-C01,1,11,"First, we trained the AI model for pneumonia from NIH and KNTA dataset; the annotation methods were heterogeneous and were not intentionally for pneumonia.",Discussion,人工已经全部签署
+P01,dev,P01-C01,2,11,The NIH dataset was loosely annotated using NLP and text min- ing method with several abnormal findings under various clinical settings.,Discussion,人工已经全部签署
+P01,dev,P01-C01,3,11,The KNTA dataset was annotated by radiologists for the existence of tuberculosis lesion under tuberculous screening setting.,Discussion,人工已经全部签署
+P01,dev,P01-C02,1,3,"Normal data were randomly extracted from NIH and KNTA (212 pieces of normal data, n = 106 for each) to set the ratio of test dataset between pneumonia and normal as 1:1.",Materials and methods,人工已经全部签署
+P01,dev,P01-C03,1,8,It was confirmed that the optimal ensemble model occurs when Models 1 and 4 are com- bined.,Results,人工已经全部签署
+P01,dev,P01-C04,1,3,A total of 70% was used for model training and the remaining 30% dataset was used as a val- idation dataset.,Materials and methods,人工已经全部签署
+P02,dev,P02-T01,1,13,The last limitation of BUSClean is the focus on ACR-defined BUS text classification fields and English text.,Discussion,人工已经全部签署
+P02,dev,P02-T02,1,4,"Lastly, remaining scans are labeled as non-B-mode if the blood flow highlighting mask comprises more than 0.5% of the scan area.",Materials and methods,人工已经全部签署
+P02,dev,P02-T03,1,13,A second limitation of the BUSClean software is the lack of a built-in cropping method for removing lesion calipers from scans.,Discussion,人工已经全部签署
+P02,dev,P02-T04,1,7,Leaving dual-view scans in evaluation datasets may lead to artificially low performance results being reported.,Materials and methods,人工已经全部签署
+P02,dev,P02-T05,1,12,BUSClean recognized the presence of text with 88.6% sensitivity and 98.3% specificity in the case study dataset.,Results,人工已经全部签署
+P02,dev,P02-T06,1,12,BUSClean recognized the presence of text with 88.6% sensitivity and 98.3% specificity in the case study dataset.,Results,人工已经全部签署
+P02,dev,P02-C01,1,12,BUSClean recognized the presence of text with 88.6% sensitivity and 98.3% specificity in the case study dataset.,Results,人工已经全部签署
+P02,dev,P02-C02,1,11,Scans imaged with an enhanced scan mode (non-B-mode; elastography scans or scans with blood flow highlighting) were iden- tified with 100% sensitivity and 99.5% specificity in the internal test dataset.,Results,人工已经全部签署
+P02,dev,P02-C03,1,4,Scans are defined as invalid if more than 75% of the scan area is black (grayscale pixel value of less than five).,Materials and methods,人工已经全部签署
+P02,dev,P02-C04,1,13,A second limitation of the BUSClean software is the lack of a built-in cropping method for removing lesion calipers from scans.,Discussion,人工已经全部签署
+P03,dev,P03-T01,1,13,In Fig 6 the clear separation of atrial flutter (AFlu) and atrial fibrillation (AFib) with respect to HEATobj is observed.,Discussion,人工已经全部签署
+P03,dev,P03-T02,1,13,In Fig 6 the clear separation of atrial flutter (AFlu) and atrial fibrillation (AFib) with respect to HEATobj is observed.,Discussion,人工已经全部签署
+P03,dev,P03-T03,1,2,"We used an expert analysis based on intracardiac measurements, which is only available with invasive procedures, as our gold standard.",Introduction,人工已经全部签署
+P03,dev,P03-T04,1,4,"The outer level contains a classical ML part such as a support vector machine (SVM), and at the inner level an inverse simulation domain knowl- edge model.",Introduction,人工已经全部签署
+P03,dev,P03-T05,1,8,"The dropout rate (10%, 20%, 30%) and nsub were tuned as hyperparameters during training using grid search cross-validation.",Methods,人工已经全部签署
+P03,dev,P03-T06,1,16,"An intrinsic limitation for classification accuracy using our approach arises from false posi- tives, cases of AFib that “by chance” are very close to multilevel blocks.",Discussion,人工已经全部签署
+P03,dev,P03-C01,1,2,"We used an expert analysis based on intracardiac measurements, which is only available with invasive procedures, as our gold standard.",Introduction,人工已经全部签署
+P03,dev,P03-C02,1,9,"In summary, we collected 380 examples which were diagnosed either AFlu (n = 190) or AFib (n = 190).",Methods,人工已经全部签署
+P03,dev,P03-C02,2,9,We used two or three disjoint examples per patient increasing the overall data size.,Methods,人工已经全部签署
+P03,dev,P03-C03,1,17,"On our gold standard test set, our approach was highly successful reaching a classification accuracy of 82.84% and area under the ROC curve of 0.9.",Conclusions,人工已经全部签署
+P03,dev,P03-C04,1,8,We used two classes of standard ML classification models: SVM and convolutional neural net- works (CNN).,Methods,人工已经全部签署
+P04,dev,P04-T01,1,2,"In this paper, we introduced a novel deep learning approach, called SleepEEGNet, for automated sleep stage scoring using a single-chan- nel EEG.",Introduction,人工已经全部签署
+P04,dev,P04-T02,1,8,"In this study, we used the Physionet Sleep-EDF dataset [15, 26]: version 1 contributed in 2013 with 61 polysomnograms (PSGs) and version 2 contributed in 2018 with 197 PSGs to evaluate the performance of the proposed method for the sleep stage scoring task.",Dataset and data preparation,人工已经全部签署
+P04,dev,P04-T03,1,3,"In this study, we used an RNN sequence to sequence model along with a convolutional neural network (CNN) to perform automatic sleep stage scoring task.",Methodology,人工已经全部签署
+P04,dev,P04-T04,1,3,"In this study, we used an RNN sequence to sequence model along with a convolutional neural network (CNN) to perform automatic sleep stage scoring task.",Methodology,人工已经全部签署
+P04,dev,P04-T05,1,8,The hypnograms (sleep stages; 30-s epochs) were manually labeled by well-trained technicians according to the Rechtschaffen and Kales standard [4].,Dataset and data preparation,人工已经全部签署
+P04,dev,P04-T06,1,6,"In other words, the attention mechanism makes the model to learn the most relevant parts of the input sequence in the decoding phase.",Methodology,人工已经全部签署
+P04,dev,P04-C01,1,8,The hypnograms (sleep stages; 30-s epochs) were manually labeled by well-trained technicians according to the Rechtschaffen and Kales standard [4].,Dataset and data preparation,人工已经全部签署
+P04,dev,P04-C02,1,13,"Therefore, to evaluate its performance on other EEG channels, the network has to be trained with new EEG epochs.",Experimental results,人工已经全部签署
+P04,dev,P04-C03,1,10,"As the inter-patient scheme seems to be a more realistic eval- uation mechanism, the results and comparisons presented in this study are based on the inter- patient paradigm.",Experimental results,人工已经全部签署
+P04,dev,P04-C04,1,8,"In this study, we used the Physionet Sleep-EDF dataset [15, 26]: version 1 contributed in 2013 with 61 polysomnograms (PSGs) and version 2 contributed in 2018 with 197 PSGs to evaluate the performance of the proposed method for the sleep stage scoring task.",Dataset and data preparation,人工已经全部签署
+P05,dev,P05-T01,1,5,Five versions of this database were coded in order to compare the diagnoses information and aggregated multimorbidity scores,Materials and methods,人工已经全部签署
+P05,dev,P05-T02,1,2,In this study we are interested in the patients’ readmission and length of stay (LoS) indicators.,Introduction,人工已经全部签署
+P05,dev,P05-T03,1,12,"In general, the experiments show that for readmission within 365 days, using all diagnosis gives the best results.",Discussion,人工已经全部签署
+P05,dev,P05-T04,1,12,"The use of a random forest regressor gave the best results for the two metrics used, MAE and MSE.",Discussion,人工已经全部签署
+P05,dev,P05-T05,1,5,We used a grid search with cross- validation to parametrize the learning algorithms.,Materials and methods,人工已经全部签署
+P05,dev,P05-T06,1,2,"The hospital frailty risk score (HFRS), which uses weighted counts [16] or the Calderon-Larrañaga score, which counts clusters of diagnoses groups [17] are other ways to build a more efficient index.",Introduction,人工已经全部签署
+P05,dev,P05-C01,1,5,"For all learning experiments, the data were split between training and testing samples, with the training sample representing 75% of the original dataset.",Materials and methods,人工已经全部签署
+P05,dev,P05-C02,1,13,"In this study we described the general characteristics of the multimorbid population hospital- ized in the CHUSE in 2017 using diagnoses information, multimorbidity or frailty scores and various machine learning techniques were used to predict key components of the hospitaliza- tion pathway: the length of stay and the rehospitalization within 30 and 365 days after initial discharge.",Conclusion,人工已经全部签署
+P05,dev,P05-C02,2,13,Random forrest algorithms were the most efficient for predicting those three outcomes.,Conclusion,人工已经全部签署
+P05,dev,P05-C03,1,5,"The machine learning methods used in this study for prediction of hospital readmission were tree classifier, a random forest classifier and a k-nearest neighbor classifier.",Materials and methods,人工已经全部签署
+P05,dev,P05-C03,2,5,For the length of stay prediction we used a tree regressor and a random forest regressor.,Materials and methods,人工已经全部签署
+P05,dev,P05-C04,1,4,"It is important to note that for the readmission analysis we excluded patients who died dur- ing their initial hospitalization, as readmission is not applicable for deceased patients.",Materials and methods,人工已经全部签署
+P06,dev,P06-T01,1,3,We initially included patients who required mechanical ventilation (MV) in the ICU.,Methodology,人工已经全部签署
+P06,dev,P06-T02,1,6,"Following our approach for feature selection and data preprocessing for ICU patients requir- ing mechanical ventilation, our final dataset included 25,202 patients from the MIMIC-III database.",Results,人工已经全部签署
+P06,dev,P06-T03,1,3,Data preprocessing involved removing columns with over 90% missing data and applying mean imputation to the remaining missing values.,Methodology,人工已经全部签署
+P06,dev,P06-T04,1,4,"Introduced in 2017, CatBoost is a novel boosting method based on Gradient-Boosted Decision Trees (GBDT).",Methodology,人工已经全部签署
+P06,dev,P06-T05,1,3,The feature selection process in this study involved several stages.,Methodology,人工已经全部签署
+P06,dev,P06-T06,1,5,Our study highlights the advantages of using CatBoost in hospital mortality prediction.,Methodology,人工已经全部签署
+P06,dev,P06-C01,1,6,"The selected cohort was randomly split into training and testing sets with a ratio of 70/30, resulting in 17,641 patients for training and 7,561 patients for test.",Results,人工已经全部签署
+P06,dev,P06-C02,1,8,The results indicated that the training and testing sets were largely comparable.,Results,人工已经全部签署
+P06,dev,P06-C02,2,8,"However, one variable, ‘Chronic_heart_failure_count,’ reflected a significant difference between the datasets, as evidenced by its p-value.",Results,人工已经全部签署
+P06,dev,P06-C03,1,3,Data preprocessing involved removing columns with over 90% missing data and applying mean imputation to the remaining missing values.,Methodology,人工已经全部签署
+P06,dev,P06-C04,1,12,The reliance on an older database may not fully capture the advancements in ICU care and patient management that have occurred over the past decade.,Discussion,人工已经全部签署
+P06,dev,P06-C04,2,12,"To address this limitation, future research should aim to leverage newer databases that reflect the latest clinical data and prac- tices, thereby improving the model’s accuracy and applicability.",Discussion,人工已经全部签署
+P07,dev,P07-T01,1,1,Mobile accelerometry is a powerful and promising option to capture long-term changes in gait in both clinical and real-world scenarios.,Abstract,人工已经全部签署
+P07,dev,P07-T02,1,2,Gait speed is one possible parameter to describe physical functional ability of patients.,Introduction,人工已经全部签署
+P07,dev,P07-T03,1,4,"The original algorithms consist of the algorithm for step detection, named stepslc, and for speed estimation, named speedsvr.",Results,人工已经全部签署
+P07,dev,P07-T04,1,4,We therefore use the reference frame of the accelerometer as our algorithm does not correct the direction of gravity.,Results,人工已经全部签署
+P07,dev,P07-T05,1,4,Variability of the mean reference speed per parcours section as measured with the measurement wheel for each subject.,Results,人工已经全部签署
+P07,dev,P07-T06,1,6,"Thus, the development of the new stepwave algorithm has been especially focused on the lower speed range.",Results,人工已经全部签署
+P07,dev,P07-C01,1,3,Six out of 20 subjects were in the gait speed range below 1.0 m/s.,Results,人工已经全部签署
+P07,dev,P07-C02,1,8,A clear limitation of our study is that the number of patients included is low.,Discussion,人工已经全部签署
+P07,dev,P07-C02,2,8,"As a result, few people are available for validation of slow gait speeds.",Discussion,人工已经全部签署
+P07,dev,P07-C02,3,8,Whether the described stepwave algorithm achieves a similarly high accuracy in a larger number of slow walking patients or in patients with even severe more gait impairment and very slow gait speeds is the subject of fur- ther studies.,Discussion,人工已经全部签署
+P07,dev,P07-C03,1,8,"Furthermore, we excluded the stairs from the speed calculation.",Discussion,人工已经全部签署
+P07,dev,P07-C03,2,8,"Here measure- ment with a rolling perambulator wheel is not working, so for this part of the parcours only the step detection is included.",Discussion,人工已经全部签署
+P07,dev,P07-C04,1,2,The subjects were asked to walk along a gait course (“parcours”) which was specifically designed to include real-world environments and scenarios and included both indoor and out- door sections.,Methods,人工已经全部签署
+P08,dev,P08-T01,1,3,"ActiGraph GT3X+ (ActiGraph, Pensacola, FL) (ActiGraph) was worn on the right hip anterior to the iliac crest as a criterion to measure MVPA.",2. Methods,人工已经全部签署
+P08,dev,P08-T02,1,3,"A Yamax Digi-Walker SW-200 (Yamax), calibrated prior to data collection, was worn on the waistband anterior to the left iliac crest as criterion measure of steps.",2. Methods,人工已经全部签署
+P08,dev,P08-T03,1,4,"Heart rate data was examined at three intensity levels of PA: sedentary behavior (SB), light PA (LPA), and MVPA.",2. Methods,人工已经全部签署
+P08,dev,P08-T04,1,4,The number of minutes available for heart rate data were different from Fitbit Charge 2 and Apple Watch 2.,2. Methods,人工已经全部签署
+P08,dev,P08-T05,1,4,"The next step was to set up the equivalence zone, although no guidelines exist to define the best equivalence zone.",2. Methods,人工已经全部签署
+P08,dev,P08-T06,1,5,Note: MPE = Mean Percent Error; MAPE = Mean Absolute Percent Error; RMSE = Root Mean Square Error; SD = Standard Deviation,3. Results,人工已经全部签署
+P08,dev,P08-C01,1,9,Participants included in the current study were healthy and mostly young adults.,4. Discussion,人工已经全部签署
+P08,dev,P08-C01,2,9,"Additional research is needed to assess validity of the moni- tors in other special populations, particularly in those without a typical locomotive pattern.",4. Discussion,人工已经全部签署
+P08,dev,P08-C02,1,4,"We used ±10% of the mean of criterion measures as the equiv- alence zone based on a series of previous studies [3,4].",2. Methods,人工已经全部签署
+P08,dev,P08-C03,1,3,"The participants were instructed on wearing six different PA monitors for a full day (24 hours) except while sleeping or bathing, and returned the monitors the next day.",2. Methods,人工已经全部签署
+P08,dev,P08-C04,1,3,"ActiGraph GT3X+ (ActiGraph, Pensacola, FL) (ActiGraph) was worn on the right hip anterior to the iliac crest as a criterion to measure MVPA.",2. Methods,人工已经全部签署
+P08,dev,P08-C04,2,3,"A Yamax Digi-Walker SW-200 (Yamax), calibrated prior to data collection, was worn on the waistband anterior to the left iliac crest as criterion measure of steps.",2. Methods,人工已经全部签署
+P09,dev,P09-T01,1,20,"Based on the above comparison, the ESGCN-EDM model outperforms other comparison models at each time step.",Experimental results and analysis,人工已经全部签署
+P09,dev,P09-T02,1,12,"In the previous section, the aPFGCN is used to capture spatial correlations among all sensors along the node dimension.",Models,人工已经全部签署
+P09,dev,P09-T03,1,1,The TCBiL module integrates 1D convolution with BiLSTM to form a unified temporal feature extraction module.,Models,人工已经全部签署
+P09,dev,P09-T04,1,16,"Table 1 lists the specifics of the dataset: (1) PeMSD4 collects traffic flow data of the San Francisco Bay Area from January 1, 2018 to February 28, 2018 involving 307 sensors.",Experimental results and analysis,人工已经全部签署
+P09,dev,P09-T05,1,16,"In this paper, the first 50 days of PeMSD4 are selected to con- struct the training and validation sets, and the remaining 9 days are used as the test set. (2) PeMSD8 contains two months of traffic flow data for the San Bernardino area from July 1, 2016 to August 31, 2016, monitored by 170 sensors.",Experimental results and analysis,人工已经全部签署
+P09,dev,P09-T06,1,17,"To evaluate the performance of the model, the experiment employs three commonly used regression evaluation metrics: Mean Absolute Error (MAE), Root Mean Square Error (RMSE), and Symmetric Mean Absolute Percentage Error (SMAPE).",Experimental results and analysis,人工已经全部签署
+P09,dev,P09-C01,1,16,"Similarly, the first 50 days of PeMSD8 are chosen for the training and validation sets, and the remaining 12 days of data are used as the test set.",Experimental results and analysis,人工已经全部签署
+P09,dev,P09-C02,1,16,"The sensors cover the highway systems of major metropolitan areas in California, with data samples recorded every 5 minutes, including sensor observations and geographic information.",Experimental results and analysis,人工已经全部签署
+P09,dev,P09-C03,1,20,"In the 1-hour long-term prediction task, under the same model parameters, the ESGCN-EDM model achieves a reduction of 7.9% in MAE, 2.1% in RMSE and 16.9% in SMAPE on the PeMSD8 dataset, and a reduction of 1.8% in MAE, 1.1% in RMSE and 3.0% in SMAPE on the PeMSD4 dataset, compared to the well-performing AMRGCN model.",Experimental results and analysis,人工已经全部签署
+P09,dev,P09-C04,1,26,"First, the performance of the model may not be stable enough when dealing with traffic flow prediction under abnormal conditions such as extreme weather or unexpected events.",Conclusion,人工已经全部签署
+P10,dev,P10-T01,1,4,"With our DCDM, we evaluated seven different CNN architectures using accuracy results and computation time.",1 Introduction,人工已经全部签署
+P10,dev,P10-T02,1,4,Our findings are the first step towards a system based on an AWS DeepLens camera for plant disease diagnosis.,1 Introduction,人工已经全部签署
+P10,dev,P10-T03,1,3,"Therefore, to address this research issue, we used a com- bination of publically available PlantVillage dataset [29] and images collected from Tarnab Farm (an agriculture research institute, Pakistan) real-cultivation environment to achieve high accuracy and a robust model.",1 Introduction,人工已经全部签署
+P10,dev,P10-T04,1,11,Transfer learning (TL) is a concept in the ML which simply means that a method learns basic knowledge in solving a particular problem and later reusing that knowledge for other more or less similar problem solution [49].,2 Materials and methodology,人工已经全部签署
+P10,dev,P10-T05,1,5,"After completion of data augmentation process, we had to re-register the images in the same dimensions, as we used two types of a dataset having different dimensions.",2 Materials and methodology,人工已经全部签署
+P10,dev,P10-T06,1,20,"On real field and test images, DCDM obtained an overall accuracy rate of 98.78%, which is higher than others as shown in Fig 12.",4 Discussion,人工已经全部签署
+P10,dev,P10-C01,1,20,"To improve its usability and applicability, we will incorporate our model into various mobile platforms such as iOS, Windows and Android-based applications in our future work.",5 Conclusion,人工已经全部签署
+P10,dev,P10-C02,1,1,"To train DCDM deep learning model, we used forty thousand images and then evaluated it on ten thousand images.",Abstract,人工已经全部签署
+P10,dev,P10-C03,1,20,"On real field and test images, DCDM obtained an overall accuracy rate of 98.78%, which is higher than others as shown in Fig 12.",4 Discussion,人工已经全部签署
+P10,dev,P10-C04,1,3,"Therefore, to address this research issue, we used a com- bination of publically available PlantVillage dataset [29] and images collected from Tarnab Farm (an agriculture research institute, Pakistan) real-cultivation environment to achieve high accuracy and a robust model.",1 Introduction,人工已经全部签署
+P11,test,P11-T01,1,3,We randomly sam- pled the Kaggle EyePACS data set consisting of 88 702 images into a training and validation set of 57 146 images and a test set of 8790 images.,Materials and methods,人工已经全部签署
+P11,test,P11-T02,1,3,We used all 1748 images from the Messidor-2 test set.,Materials and methods,人工已经全部签署
+P11,test,P11-T03,1,4,We trained the algorithm with the same neural network architecture as in the original study: the InceptionV3 model proposed by Szegedy et al [22].,Materials and methods,人工已经全部签署
+P11,test,P11-T04,1,5,"Therefore, we used RMSProp as our optimiza- tion procedure.",Materials and methods,人工已经全部签署
+P11,test,P11-T05,1,6,"For the training data obtained in this reproduction study, only grades for diabetic retinopathy were present.",Materials and methods,人工已经全部签署
+P11,test,P11-T06,1,2,"Our algorithm’s AUC for detecting rDR for our EyePACS and Messidor-2 test sets were 0.951 (95% CI, 0.947-0.956) and 0.853 (95% CI, 0.835-0.871), respectively.",Introduction,人工已经全部签署
+P11,test,P11-C01,1,9,"The number of grades per image is a possible explanation of Gulshan et al’s superior results, but we cannot quantify the impact.",Conclusion,人工已经全部签署
+P11,test,P11-C01,2,9,"65% specificity for the training and test set, respectively, and it is not possible to distinguish the contribution from the overfitting from that of the low number of grades.",Conclusion,人工已经全部签署
+P11,test,P11-C02,1,2,"Our algorithm’s AUC for detecting rDR for our EyePACS and Messidor-2 test sets were 0.951 (95% CI, 0.947-0.956) and 0.853 (95% CI, 0.835-0.871), respectively.",Introduction,人工已经全部签署
+P11,test,P11-C03,1,9,The source code of this reproduction study and instructions for running the reproduced experiments are available at https://github.com/mikevoets/jama16-retina-replication.,Conclusion,人工已经全部签署
+P11,test,P11-C04,1,4,We trained the algorithm with the same neural network architecture as in the original study: the InceptionV3 model proposed by Szegedy et al [22].,Materials and methods,人工已经全部签署
+P12,test,P12-T01,1,12,"Using the BraTS2023 public training set as the research object, 60 glioma samples were randomly selected as the test set, including 15 cases of LGG and 45 cases of HGG.",4 Results and discussion,人工已经全部签署
+P12,test,P12-T02,1,10,"Thus, the refined 3D U-Net network model facilitates intelligent segmentation of 3D-MRI glioma.",3 3D-MRI brain glioma intelligent segmentation network model based on improved 3D U-Net,人工已经全部签署
+P12,test,P12-T03,1,10,"Moreover, traditional batch normalization has been substituted with Instance Normalization to offset the randomness intro­ duced by small batch training, a necessity due to memory limitations.",3 3D-MRI brain glioma intelligent segmentation network model based on improved 3D U-Net,人工已经全部签署
+P12,test,P12-T04,1,3,"To tackle the issue of class imbalance and enhance the learning of misclassified voxels, we devise a loss function by combining the Dice loss and Focal loss functions.",1 Introduction,人工已经全部签署
+P12,test,P12-T05,1,3,"To tackle the issue of class imbalance and enhance the learning of misclassified voxels, we devise a loss function by combining the Dice loss and Focal loss functions.",1 Introduction,人工已经全部签署
+P12,test,P12-T06,1,12,"We use Dice Similarity Coefficient (DSC), Hausdorff distance (HD95), recall, and precision for evaluation.",4 Results and discussion,人工已经全部签署
+P12,test,P12-C01,1,21,"The Dice loss function and Focal loss function are combined to train the improved 3D U-Net network model, thereby optimizing segmentation accuracy and generalization ability, ultimately improving the accuracy and reliability of diagnosis, and providing a scientific basis for clinical diagnosis and treatment.",5 Discussion,人工已经全部签署
+P12,test,P12-C02,1,12,"Using the BraTS2023 public training set as the research object, 60 glioma samples were randomly selected as the test set, including 15 cases of LGG and 45 cases of HGG.",4 Results and discussion,人工已经全部签署
+P12,test,P12-C03,1,10,"Moreover, traditional batch normalization has been substituted with Instance Normalization to offset the randomness intro­ duced by small batch training, a necessity due to memory limitations.",3 3D-MRI brain glioma intelligent segmentation network model based on improved 3D U-Net,人工已经全部签署
+P12,test,P12-C04,1,16,"Specifically, in the WT segmentation of the complete tumor region, the DSC, Recall, and Precision values are 0.9168, 0.9426, and 0.9375, respectively.",4 Results and discussion,人工已经全部签署
+P13,test,P13-T01,1,11,The addition of a calibration PPG-BP measure to the model reduces the STDE on the test set by more than 10%.,Results,人工已经全部签署
+P13,test,P13-T02,1,1,Blood pressure (BP) is a crucial biomarker giving valuable information regarding cardiovas- cular diseases but requires accurate continuous monitoring to maximize its value.,Abstract,人工已经全部签署
+P13,test,P13-T03,1,11,The addition of a calibration PPG-BP measure to the model reduces the STDE on the test set by more than 10%.,Results,人工已经全部签署
+P13,test,P13-T04,1,7,"In this study, Lasso (least absolute shrinkage and selection operator) regression [24] is applied to define a subset of relevant features.",Materials and methods,人工已经全部签署
+P13,test,P13-T05,1,8,Support vector regression (SVR) [26].,Materials and methods,人工已经全部签署
+P13,test,P13-T06,1,8,Gaussian process regression (GPR) [28].,Materials and methods,人工已经全部签署
+P13,test,P13-C01,1,7,"In this study, Lasso (least absolute shrinkage and selection operator) regression [24] is applied to define a subset of relevant features.",Materials and methods,人工已经全部签署
+P13,test,P13-C02,1,4,"It includes recordings of 40 adult patients undergoing general anesthesia for various surgical reasons (ear-, nose-, throat- or neurosur- gery).",Materials and methods,人工已经全部签署
+P13,test,P13-C03,1,17,"The evaluation carried out showed a good agreement of the estimate with the invasive reference, as well as the model’s ability to track acute BP changes induced by anesthesia.",Conclusion,人工已经全部签署
+P13,test,P13-C03,2,17,Future work will investigate BP varia- tions resulting from different physiological mechanisms.,Conclusion,人工已经全部签署
+P13,test,P13-C03,3,17,"It will also determine how well the model adapts to other use cases of interest, such as the ambulatory monitoring of people with hypertension.",Conclusion,人工已经全部签署
+P13,test,P13-C04,1,5,The PPG signals are then divided into 20 seconds segments with 50% overlap.,Materials and methods,人工已经全部签署
+P14,test,P14-T01,1,4,"The GAMEEMO dataset was used in this study, which contains EEG signals recorded with 14 electrodes while partici­ pants played computer games.",Materials and methods,人工已经全部签署
+P14,test,P14-T02,1,4,"The GAMEEMO dataset was used in this study, which contains EEG signals recorded with 14 electrodes while partici­ pants played computer games.",Materials and methods,人工已经全部签署
+P14,test,P14-T03,1,9,"To illustrate how the EoE‑phase feature is derived, a representative phaseEn sequence is shown in Fig 7.",Results,人工已经全部签署
+P14,test,P14-T04,1,1,"However, traditional entropy metrics—such as Shannon entropy (ShanEn) and its variants—often lack sensitivity to transient dynamics and multiscale irregularities in the brain’s electrical activity.",Abstract,人工已经全部签署
+P14,test,P14-T05,1,9,"To illustrate how the EoE‑phase feature is derived, a representative phaseEn sequence is shown in Fig 7.",Results,人工已经全部签署
+P14,test,P14-T06,1,3,"We implement a consistent classification pipeline across six classifiers: K-Nearest Neighbors (KNN), Linear Discriminant Analysis (LDA), Support Vector Machine (SVM), Decision Tree (DT), Random Forest (RF), and Adaptive Boosting (Ada­ Boost), ensuring rigorous benchmarking.",Introduction,人工已经全部签署
+P14,test,P14-C01,1,22,The GAMEEMO dataset includes only four discrete emotional states and a relatively homogeneous subject group.,Conclusion,人工已经全部签署
+P14,test,P14-C01,2,22,"Future research should expand to continuous emotion models (valence-arousal space) and larger, more diverse populations.",Conclusion,人工已经全部签署
+P14,test,P14-C02,1,4,"Only the 14 active channels were used for feature extraction and subse­ quent analysis, while the reference electrodes were excluded.",Materials and methods,人工已经全部签署
+P14,test,P14-C03,1,22,"Classification results using RF reached 71.7% accuracy, 0.701 F1 – score and 0.869 AUC for four-class emotion recognition, outperforming alternative feature-model combinations.",Conclusion,人工已经全部签署
+P14,test,P14-C04,1,4,"These methods were used on EEG segments, each consisting of a central 120 seconds of recordings across 14 channels.",Materials and methods,人工已经全部签署
+P15,test,P15-T01,1,4,"MIMIC-III (Medical Information Mart for Intensive Care III) is a large, freely and publicly available database comprising deidentified health-related data associated with over 40k patients who stayed in critical care units of the Beth Israel Deaconess Medical Center (BIDMC) between 2001 and 2012.",Methods,人工已经全部签署
+P15,test,P15-T02,1,4,Our study amounts therefore to a binary classification problem where the positive class represents the prolonged stays (PLOS = 7.28%) vs. the regular stays (RLOS = 92.72%).,Methods,人工已经全部签署
+P15,test,P15-T03,1,4,Our study amounts therefore to a binary classification problem where the positive class represents the prolonged stays (PLOS = 7.28%) vs. the regular stays (RLOS = 92.72%).,Methods,人工已经全部签署
+P15,test,P15-T04,1,10,The AutoGluon TabularPredictor may then be leveraged as previously for the structured data.,Methods,人工已经全部签署
+P15,test,P15-T05,1,8,"In this study we have focused mostly on the overall impor- tance of the 20 most relevant features, either through permutation importance [42] or through Local Interpretable Model-agnostic Explanations (LIME) [43].",Methods,人工已经全部签署
+P15,test,P15-T06,1,8,"In this study we have focused mostly on the overall impor- tance of the 20 most relevant features, either through permutation importance [42] or through Local Interpretable Model-agnostic Explanations (LIME) [43].",Methods,人工已经全部签署
+P15,test,P15-C01,1,17,The MIMIC III database is used here in a retrospec- tive study.,Discussion,人工已经全部签署
+P15,test,P15-C01,2,17,"In real life and in real time, many of these variables will not always be available, thereby questioning the generalizability of our results.",Discussion,人工已经全部签署
+P15,test,P15-C01,3,17,Our results are very specific to the Boston Beth Israel Deaconess Medical Center with a focus on intensive care units; thus it may not generalize well.,Discussion,人工已经全部签署
+P15,test,P15-C02,1,4,Only adult in-hospital stays were selected and included in the analyses.,Methods,人工已经全部签署
+P15,test,P15-C02,2,4,"Hospital mortality, patients less than 18 years old, and hospital LOS less than 24 hours were also excluded, and duplicate admissions ID removed.",Methods,人工已经全部签署
+P15,test,P15-C03,1,4,"The two variables (patient’s weight, albumin min) con- taining more than 20% missing values were dropped.",Methods,人工已经全部签署
+P15,test,P15-C04,1,4,Our study amounts therefore to a binary classification problem where the positive class represents the prolonged stays (PLOS = 7.28%) vs. the regular stays (RLOS = 92.72%).,Methods,人工已经全部签署
+P16,test,P16-T01,1,4,"The study utilized the 2015 Behavioral Risk Factor Surveillance System (BRFSS) dataset, which is publicly available and de-identified.",Materials and methods,人工已经全部签署
+P16,test,P16-T02,1,12,"In a comparative analysis utilizing data from the BRFSS, the Extra Trees Classifier emerged as the most effective model, achieving an accuracy exceeding 90% and an AUC of 0.99, thereby demonstrating its superior discriminatory power in distinguishing between diabetes cases and non-cases [21].",Discussion,人工已经全部签署
+P16,test,P16-T03,1,7,"Finally, the SHAP framework was employed to interpret the predictive results, ensuring transparency in model decision-making.",Methods,人工已经全部签署
+P16,test,P16-T04,1,4,"Table 1 presents mean BMI above 28 kg/m2, indicating a predominantly overweight or obese population.",Materials and methods,人工已经全部签署
+P16,test,P16-T05,1,11,"In contrast, high blood pressure demonstrates a strong positive correlation with diabetes risk, reinforcing the well-documented interplay between hypertension and metabolic disorders.",Results,人工已经全部签署
+P16,test,P16-T06,1,14,"Firstly, the reliance on data from the BRFSS may introduce biases due to self-reported measures, which can be influenced by social desirability and recall bias.",Discussion,人工已经全部签署
+P16,test,P16-C01,1,4,"This dataset comprises 253,680 of observations and includes more than twenty features that provide insights into various determinants of health, includ­ ing diabetes.",Materials and methods,人工已经全部签署
+P16,test,P16-C02,1,12,"In a comparative analysis utilizing data from the BRFSS, the Extra Trees Classifier emerged as the most effective model, achieving an accuracy exceeding 90% and an AUC of 0.99, thereby demonstrating its superior discriminatory power in distinguishing between diabetes cases and non-cases [21].",Discussion,人工已经全部签署
+P16,test,P16-C03,1,4,"The BRFSS employs a random-digit-dialing methodology, ensuring a representative sample of the adult population, although it is important to note that some variables are self- reported, which may introduce biases such as social desirability or recall bias [17,18].",Materials and methods,人工已经全部签署
+P16,test,P16-C03,2,14,"Firstly, the reliance on data from the BRFSS may introduce biases due to self-reported measures, which can be influenced by social desirability and recall bias.",Discussion,人工已经全部签署
+P16,test,P16-C04,1,15,"Additionally, while the Extra Trees Classifier demonstrated superior predictive accuracy, the study’s cross-sectional design limits the ability to establish causal relationships between the identified risk factors and diabetes.",Discussion,人工已经全部签署
+P17,test,P17-T01,1,4,We placed the GAITRite electronic mat in the middle of the walkway to measure steady-state walking.,Methods,人工已经全部签署
+P17,test,P17-T02,1,4,"We fixed an IMU to each participant at the 3rd– 4th lumbar vertebrae using Hypafix, a soft, stretchable, non-woven polyester material that adapts well to body contours.",Methods,人工已经全部签署
+P17,test,P17-T03,1,8,The roll angle represents the movement related to mediolateral (ML) stability and is related to gait speed.,Discussion,人工已经全部签署
+P17,test,P17-T04,1,4,"Model 0 included age, sex, sole length, cadence, and VHD.",Methods,人工已经全部签署
+P17,test,P17-T05,1,5,"NSL, normalized step length grouped by k-means clustering; VHD, vertical height displacement (mean of the maximum and minimum vertical heights within a step); POMA, Tinetti Performance Oriented Mobility Assessment",Methods,人工已经全部签署
+P17,test,P17-T06,1,7,IMU: inertia measurement unit; ME: mean error (%); MAE: mean absolute error (%); RMSE: root mean square error (cm/s); ICC: intraclass correlation coefficient.,Results,人工已经全部签署
+P17,test,P17-C01,1,4,We placed the GAITRite electronic mat in the middle of the walkway to measure steady-state walking.,Methods,人工已经全部签署
+P17,test,P17-C01,2,4,The GAITRite is a portable gait analysis walkway system connected to the USB port of a computer that measures temporal and spatial gait parameters via an electronic walkway at 100 Hz.,Methods,人工已经全部签署
+P17,test,P17-C02,1,4,"We asked each participant to walk back and forth three times on a 14 m flat straight walkway at a comfortable self-selected pace, and to start turning after passing the 14 m line.",Methods,人工已经全部签署
+P17,test,P17-C03,1,9,"First, all participants were healthy older adults.",Discussion,人工已经全部签署
+P17,test,P17-C03,2,9,"There- fore, the performance of our gait speed estimation algorithm may be reduced in frail older adults, who may have quite different gait patterns from healthy older adults.",Discussion,人工已经全部签署
+P17,test,P17-C04,1,4,"We fixed an IMU to each participant at the 3rd– 4th lumbar vertebrae using Hypafix, a soft, stretchable, non-woven polyester material that adapts well to body contours.",Methods,人工已经全部签署
+P18,test,P18-T01,1,1,"Human activity recognition (HAR), using wearable sensors, is a growing area with the po- tential to provide valuable information on patient mobility to rehabilitation specialists.",Abstract,人工已经全部签署
+P18,test,P18-T02,1,5,A ten second sample of accelerometer data was collected while the participant was standing still.,Materials and Methods,人工已经全部签署
+P18,test,P18-T03,1,11,"Mean gyroscope output on the y and z axes (features 70, 71) were selected by CFS for all populations.",Results,人工已经全部签署
+P18,test,P18-T04,1,14,"For the Relief-F subset, no features were selected for all populations when comparing sitting, standing and lying (level 3).",Results,人工已经全部签署
+P18,test,P18-T05,1,16,Three filter-based feature selection methods were used so that identification of useful features could be performed inde- pendent of the classifier.,Conclusion,人工已经全部签署
+P18,test,P18-T06,1,8,"To evaluate whether the feature subsets were more effective for classification than the entire feature set, three common classifiers were run using all features and then using the feature sub- sets: Naïve Bayes, SVM, and j48 from the Arizona State University Feature Selection repository [17].",Materials and Methods,人工已经全部签署
+P18,test,P18-C01,1,4,"For HAR in this study, six activity classes were defined and labelled from the video record- ings: sit, stand, lie, large movements (including walking, small steps, opening doors), stairs, and small movements (common activities of daily living that are often used in HAR studies [12,13,15]).",Materials and Methods,人工已经全部签署
+P18,test,P18-C02,1,3,"A convenience sample of 15 able-bodied participants, 17 participants over the age of 65, and 12 stroke patients were involved in this study (Table 1).",Materials and Methods,人工已经全部签署
+P18,test,P18-C03,1,8,"For each population, leave-one out cross validation was performed (as in [16]) at each level.",Materials and Methods,人工已经全部签署
+P18,test,P18-C03,2,8,"Data from all but one partici- pant were used to train the classifier, which was then tested on data from the one “left out” par- ticipant.",Materials and Methods,人工已经全部签署
+P18,test,P18-C03,3,8,"This was repeated for each participant (i.e., cross validation) to generate an accuracy data set for statistical analysis.",Materials and Methods,人工已经全部签署
+P18,test,P18-C04,1,10,"Four of 168 cases showed decreased classifier performance, though three of the accuracy differ- ences were 1.6% or less, which is not clinically significant.",Results,人工已经全部签署
+P19,test,P19-T01,1,19,"The innovative adaptive graph learning module reveals deeper inter-node correlations during training, accurately reflecting complex road network topologies.",Conclusion,人工已经全部签署
+P19,test,P19-T02,1,20,"Although the proposed adaptive graph learning mod- ule effectively models complex road network topologies, it has not yet achieved dynamic updates of the adjacency matrix to capture instantaneous traffic variations.",Conclusion,人工已经全部签署
+P19,test,P19-T03,1,4,"Meanwhile, the multi-scale temporal convolution component is designed to capture information from various time scales concurrently, addressing the limitation of traditional temporal convolutions that are restricted to a single time scale.",Introduction,人工已经全部签署
+P19,test,P19-T04,1,11,"This paper uses three effectiveness metrics to assess the accuracy of the model: Root Mean Square Error (RMSE), Mean Absolute Error (MAE), and Mean Absolute Percentage Error (MAPE).",Experiments,人工已经全部签署
+P19,test,P19-T05,1,11,"This paper uses three effectiveness metrics to assess the accuracy of the model: Root Mean Square Error (RMSE), Mean Absolute Error (MAE), and Mean Absolute Percentage Error (MAPE).",Experiments,人工已经全部签署
+P19,test,P19-T06,1,11,"This paper uses three effectiveness metrics to assess the accuracy of the model: Root Mean Square Error (RMSE), Mean Absolute Error (MAE), and Mean Absolute Percentage Error (MAPE).",Experiments,人工已经全部签署
+P19,test,P19-C01,1,11,"This paper uses three effectiveness metrics to assess the accuracy of the model: Root Mean Square Error (RMSE), Mean Absolute Error (MAE), and Mean Absolute Percentage Error (MAPE).",Experiments,人工已经全部签署
+P19,test,P19-C02,1,20,"In addition, this study mainly focuses on short-term traffic prediction using the PeMS dataset, and the model’s generalization ability for long-term forecasting remains limited.",Conclusion,人工已经全部签署
+P19,test,P19-C02,2,20,Future work may explore the incorporation of dynamic graph modeling mechanisms and further enhance long-term prediction performance.,Conclusion,人工已经全部签署
+P19,test,P19-C03,1,12,"The proposed model is compared to 12 advanced benchmark models, as outlined below",Experiments,人工已经全部签署
+P19,test,P19-C04,1,19,"Using non-end-to-end training with alternating optimization of prediction and graph learning module parameters, it improves each module from its local optimum, signifi- cantly enhancing predictive performance.",Conclusion,人工已经全部签署
+P20,test,P20-T01,1,8,"Date Palm data includes three directories: brown spots (470 files), healthy (1203 files), and white scale (958 files).",III. Experimental results and discussion,人工已经全部签署
+P20,test,P20-T02,1,17,"In this study, two approaches of deep learning have been implemented for Palm leaf disease classification, namely Residual Network (ResNet) and transfer learning of Inception ResNet.",IV. Conclusion,人工已经全部签署
+P20,test,P20-T03,1,15,"Moreover, the proposed MResNet model acquires the best validation accuracy of 100% at 30 epochs.",III. Experimental results and discussion,人工已经全部签署
+P20,test,P20-T04,1,9,The activation function Softmax was chosen in the last layer and loss function was selected as categorical cross entropy.,III. Experimental results and discussion,人工已经全部签署
+P20,test,P20-T05,1,9,The activation function Softmax was chosen in the last layer and loss function was selected as categorical cross entropy.,III. Experimental results and discussion,人工已经全部签署
+P20,test,P20-T06,1,15,"Moreover, the proposed MResNet model acquires the best validation accuracy of 100% at 30 epochs.",III. Experimental results and discussion,人工已经全部签署
+P20,test,P20-C01,1,9,The activation function Softmax was chosen in the last layer and loss function was selected as categorical cross entropy.,III. Experimental results and discussion,人工已经全部签署
+P20,test,P20-C02,1,9,The maximum of epochs was defined in the training of models as 30 epochs.,III. Experimental results and discussion,人工已经全部签署
+P20,test,P20-C03,1,8,"Date Palm data includes three directories: brown spots (470 files), healthy (1203 files), and white scale (958 files).",III. Experimental results and discussion,人工已经全部签署
+P20,test,P20-C04,1,8,"In our experiments, the size of the images is first changed to 192×350×3 for ResNet architec- tures while for the Inception ResNet architecture, the images are changed to 299×299×3 pixels.",III. Experimental results and discussion,人工已经全部签署
