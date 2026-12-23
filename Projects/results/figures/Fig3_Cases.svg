@@ -1,0 +1,717 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="719.646562pt" height="206.944938pt" viewBox="0 0 719.646562 206.944938" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-23T04:02:53.402844</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.7.5, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 206.944938 
+L 719.646562 206.944938 
+L 719.646562 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 92.886563 177.839625 
+L 706.686563 177.839625 
+L 706.686563 33.695625 
+L 92.886563 33.695625 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p72dc8d1c5a)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAC/4AAALRCAYAAABY0pnfAAApoUlEQVR4nOzcP04UcRyHYTHcwJLWnmy9BZUd0dYazuIx2IKKloQLeACzIfZ2lpwBe/9EJwLfd7LPc4JPsdmZ+c2bOfry7evjKxbZ7q6nJwAAwGIXm9PpCauz299PTwAAAAAAAJ7Q1f5uesLqXG7OpycAMEBjsIy+gJfwenoAAAAAAAAAAAAAAADwZ8J/AAAAAAAAAAAAAAAIE/4DAAAAAAAAAAAAAECY8B8AAAAAAAAAAAAAAMKE/wAAAAAAAAAAAAAAECb8BwAAAAAAAAAAAACAMOE/AAAAAAAAAAAAAACECf8BAAAAAAAAAAAAACBM+A8AAAAAAAAAAAAAAGHCfwAAAAAAAAAAAAAACBP+AwAAAAAAAAAAAABAmPAfAAAAAAAAAAAAAADChP8AAAAAAAAAAAAAABAm/AcAAAAAAAAAAAAAgDDhPwAAAAAAAAAAAAAAhAn/AQAAAAAAAAAAAAAgTPgPAAAAAAAAAAAAAABhwn8AAAAAAAAAAAAAAAgT/gMAAAAAAAAAAAAAQJjwHwAAAAAAAAAAAAAAwoT/AAAAAAAAAAAAAAAQJvwHAAAAAAAAAAAAAIAw4T8AAAAAAAAAAAAAAIQJ/wEAAAAAAAAAAAAAIEz4DwAAAAAAAAAAAAAAYcJ/AAAAAAAAAAAAAAAIE/4DAAAAAAAAAAAAAECY8B8AAAAAAAAAAAAAAMKE/wAAAAAAAAAAAAAAECb8BwAAAAAAAAAAAACAMOE/AAAAAAAAAAAAAACECf8BAAAAAAAAAAAAACBM+A8AAAAAAAAAAAAAAGHCfwAAAAAAAAAAAAAACBP+AwAAAAAAAAAAAABAmPAfAAAAAAAAAAAAAADChP8AAAAAAAAAAAAAABAm/AcAAAAAAAAAAAAAgDDhPwAAAAAAAAAAAAAAhAn/AQAAAAAAAAAAAAAgTPgPAAAAAAAAAAAAAABhwn8AAAAAAAAAAAAAAAgT/gMAAAAAAAAAAAAAQJjwHwAAAAAAAAAAAAAAwoT/AAAAAAAAAAAAAAAQJvwHAAAAAAAAAAAAAIAw4T8AAAAAAAAAAAAAAIQJ/wEAAAAAAAAAAAAAIEz4DwAAAAAAAAAAAAAAYcJ/AAAAAAAAAAAAAAAIE/4DAAAAAAAAAAAAAECY8B8AAAAAAAAAAAAAAMKE/wAAAAAAAAAAAAAAECb8BwAAAAAAAAAAAACAMOE/AAAAAAAAAAAAAACECf8BAAAAAAAAAAAAACBM+A8AAAAAAAAAAAAAAGHCfwAAAAAAAAAAAAAACBP+AwAAAAAAAAAAAABAmPAfAAAAAAAAAAAAAADChP8AAAAAAAAAAAAAABAm/AcAAAAAAAAAAAAAgDDhPwAAAAAAAAAAAAAAhAn/AQAAAAAAAAAAAAAgTPgPAAAAAAAAAAAAAABhwn8AAAAAAAAAAAAAAAgT/gMAAAAAAAAAAAAAQJjwHwAAAAAAAAAAAAAAwoT/AAAAAAAAAAAAAAAQJvwHAAAAAAAAAAAAAIAw4T8AAAAAAAAAAAAAAIQJ/wEAAAAAAAAAAAAAIEz4DwAAAAAAAAAAAAAAYcJ/AAAAAAAAAAAAAAAIE/4DAAAAAAAAAAAAAECY8B8AAAAAAAAAAAAAAMKE/wAAAAAAAAAAAAAAECb8BwAAAAAAAAAAAACAMOE/AAAAAAAAAAAAAACECf8BAAAAAAAAAAAAACBM+A8AAAAAAAAAAAAAAGHCfwAAAAAAAAAAAAAACBP+AwAAAAAAAAAAAABAmPAfAAAAAAAAAAAAAADChP8AAAAAAAAAAAAAABAm/AcAAAAAAAAAAAAAgDDhPwAAAAAAAAAAAAAAhAn/AQAAAAAAAAAAAAAgTPgPAAAAAAAAAAAAAABhwn8AAAAAAAAAAAAAAAgT/gMAAAAAAAAAAAAAQJjwHwAAAAAAAAAAAAAAwoT/AAAAAAAAAAAAAAAQJvwHAAAAAAAAAAAAAIAw4T8AAAAAAAAAAAAAAIQJ/wEAAAAAAAAAAAAAIEz4DwAAAAAAAAAAAAAAYcJ/AAAAAAAAAAAAAAAIE/4DAAAAAAAAAAAAAECY8B8AAAAAAAAAAAAAAMKE/wAAAAAAAAAAAAAAECb8BwAAAAAAAAAAAACAMOE/AAAAAAAAAAAAAACECf8BAAAAAAAAAAAAACBM+A8AAAAAAAAAAAAAAGHCfwAAAAAAAAAAAAAACBP+AwAAAAAAAAAAAABAmPAfAAAAAAAAAAAAAADChP8AAAAAAAAAAAAAABAm/AcAAAAAAAAAAAAAgDDhPwAAAAAAAAAAAAAAhAn/AQAAAAAAAAAAAAAgTPgPAAAAAAAAAAAAAABhwn8AAAAAAAAAAAAAAAgT/gMAAAAAAAAAAAAAQJjwHwAAAAAAAAAAAAAAwoT/AAAAAAAAAAAAAAAQJvwHAAAAAAAAAAAAAIAw4T8AAAAAAAAAAAAAAIQJ/wEAAAAAAAAAAAAAIEz4DwAAAAAAAAAAAAAAYcJ/AAAAAAAAAAAAAAAIE/4DAAAAAAAAAAAAAECY8B8AAAAAAAAAAAAAAMKE/wAAAAAAAAAAAAAAECb8BwAAAAAAAAAAAACAMOE/AAAAAAAAAAAAAACECf8BAAAAAAAAAAAAACBM+A8AAAAAAAAAAAAAAGHCfwAAAAAAAAAAAAAACBP+AwAAAAAAAAAAAABAmPAfAAAAAAAAAAAAAADChP8AAAAAAAAAAAAAABAm/AcAAAAAAAAAAAAAgDDhPwAAAAAAAAAAAAAAhAn/AQAAAAAAAAAAAAAgTPgPAAAAAAAAAAAAAABhwn8AAAAAAAAAAAAAAAgT/gMAAAAAAAAAAAAAQJjwHwAAAAAAAAAAAAAAwoT/AAAAAAAAAAAAAAAQJvwHAAAAAAAAAAAAAIAw4T8AAAAAAAAAAAAAAIQJ/wEAAAAAAAAAAAAAIEz4DwAAAAAAAAAAAAAAYcJ/AAAAAAAAAAAAAAAIE/4DAAAAAAAAAAAAAECY8B8AAAAAAAAAAAAAAMKE/wAAAAAAAAAAAAAAECb8BwAAAAAAAAAAAACAMOE/AAAAAAAAAAAAAACECf8BAAAAAAAAAAAAACBM+A8AAAAAAAAAAAAAAGHCfwAAAAAAAAAAAAAACBP+AwAAAAAAAAAAAABAmPAfAAAAAAAAAAAAAADChP8AAAAAAAAAAAAAABAm/AcAAAAAAAAAAAAAgDDhPwAAAAAAAAAAAAAAhAn/AQAAAAAAAAAAAAAgTPgPAAAAAAAAAAAAAABhwn8AAAAAAAAAAAAAAAgT/gMAAAAAAAAAAAAAQJjwHwAAAAAAAAAAAAAAwoT/AAAAAAAAAAAAAAAQJvwHAAAAAAAAAAAAAIAw4T8AAAAAAAAAAAAAAIQJ/wEAAAAAAAAAAAAAIEz4DwAAAAAAAAAAAAAAYcJ/AAAAAAAAAAAAAAAIE/4DAAAAAAAAAAAAAECY8B8AAAAAAAAAAAAAAMKE/wAAAAAAAAAAAAAAECb8BwAAAAAAAAAAAACAMOE/AAAAAAAAAAAAAACECf8BAAAAAAAAAAAAACBM+A8AAAAAAAAAAAAAAGHCfwAAAAAAAAAAAAAACBP+AwAAAAAAAAAAAABAmPAfAAAAAAAAAAAAAADCjre76+kNwE8uNqfTE1Znt7+fngAAea6Xy13t76YnrM7l5nx6wup8fnM0PWFVzh4epycAv+GauYzrJS/BGeNy292n6Qmr4r8MAP6N56Xl3GcAHB7vSpbzvoSX4LxsmZ372MU8Ly3ni/8AAAAAAAAAAAAAABAm/AcAAAAAAAAAAAAAgDDhPwAAAAAAAAAAAAAAhAn/AQAAAAAAAAAAAAAgTPgPAAAAAAAAAAAAAABhwn8AAAAAAAAAAAAAAAgT/gMAAAAAAAAAAAAAQJjwHwAAAAAAAAAAAAAAwoT/AAAAAAAAAAAAAAAQJvwHAAAAAAAAAAAAAIAw4T8AAAAAAAAAAAAAAIQJ/wEAAAAAAAAAAAAAIEz4DwAAAAAAAAAAAAAAYcJ/AAAAAAAAAAAAAAAIE/4DAAAAAAAAAAAAAECY8B8AAAAAAAAAAAAAAMKE/wAAAAAAAAAAAAAAECb8BwAAAAAAAAAAAACAMOE/AAAAAAAAAAAAAACECf8BAAAAAAAAAAAAACBM+A8AAAAAAAAAAAAAAGHCfwAAAAAAAAAAAAAACBP+AwAAAAAAAAAAAABAmPAfAAAAAAAAAAAAAADChP8AAAAAAAAAAAAAABAm/AcAAAAAAAAAAAAAgDDhPwAAAAAAAAAAAAAAhAn/AQAAAAAAAAAAAAAgTPgPAAAAAAAAAAAAAABhwn8AAAAAAAAAAAAAAAgT/gMAAAAAAAAAAAAAQJjwHwAAAAAAAAAAAAAAwoT/AAAAAAAAAAAAAAAQJvwHAAAAAAAAAAAAAIAw4T8AAAAAAAAAAAAAAIQJ/wEAAAAAAAAAAAAAIEz4DwAAAAAAAAAAAAAAYcJ/AAAAAAAAAAAAAAAIE/4DAAAAAAAAAAAAAECY8B8AAAAAAAAAAAAAAMKE/wAAAAAAAAAAAAAAECb8BwAAAAAAAAAAAACAMOE/AAAAAAAAAAAAAACECf8BAAAAAAAAAAAAACBM+A8AAAAAAAAAAAAAAGHCfwAAAAAAAAAAAAAACBP+AwAAAAAAAAAAAABAmPAfAAAAAAAAAAAAAADChP8AAAAAAAAAAAAAABAm/AcAAAAAAAAAAAAAgDDhPwAAAAAAAAAAAAAAhAn/AQAAAAAAAAAAAAAgTPgPAAAAAAAAAAAAAABhwn8AAAAAAAAAAAAAAAgT/gMAAAAAAAAAAAAAQJjwHwAAAAAAAAAAAAAAwoT/AAAAAAAAAAAAAAAQJvwHAAAAAAAAAAAAAIAw4T8AAAAAAAAAAAAAAIQJ/wEAAAAAAAAAAAAAIEz4DwAAAAAAAAAAAAAAYcJ/AAAAAAAAAAAAAAAIE/4DAAAAAAAAAAAAAECY8B8AAAAAAAAAAAAAAMKE/wAAAAAAAAAAAAAAECb8BwAAAAAAAAAAAACAMOE/AAAAAAAAAAAAAACECf8BAAAAAAAAAAAAACBM+A8AAAAAAAAAAAAAAGHCfwAAAAAAAAAAAAAACBP+AwAAAAAAAAAAAABAmPAfAAAAAAAAAAAAAADChP8AAAAAAAAAAAAAABAm/AcAAAAAAAAAAAAAgDDhPwAAAAAAAAAAAAAAhAn/AQAAAAAAAAAAAAAgTPgPAAAAAAAAAAAAAABhwn8AAAAAAAAAAAAAAAgT/gMAAAAAAAAAAAAAQJjwHwAAAAAAAAAAAAAAwoT/AAAAAAAAAAAAAAAQJvwHAAAAAAAAAAAAAIAw4T8AAAAAAAAAAAAAAIQJ/wEAAAAAAAAAAAAAIEz4DwAAAAAAAAAAAAAAYcJ/AAAAAAAAAAAAAAAIE/4DAAAAAAAAAAAAAECY8B8AAAAAAAAAAAAAAMKE/wAAAAAAAAAAAAAAECb8BwAAAAAAAAAAAACAMOE/AAAAAAAAAAAAAACECf8BAAAAAAAAAAAAACBM+A8AAAAAAAAAAAAAAGHCfwAAAAAAAAAAAAAACBP+AwAAAAAAAAAAAABAmPAfAAAAAAAAAAAAAADChP8AAAAAAAAAAAAAABAm/AcAAAAAAAAAAAAAgDDhPwAAAAAAAAAAAAAAhAn/AQAAAAAAAAAAAAAgTPgPAAAAAAAAAAAAAABhwn8AAAAAAAAAAAAAAAgT/gMAAAAAAAAAAAAAQJjwHwAAAAAAAAAAAAAAwoT/AAAAAAAAAAAAAAAQJvwHAAAAAAAAAAAAAIAw4T8AAAAAAAAAAAAAAIQJ/wEAAAAAAAAAAAAAIEz4DwAAAAAAAAAAAAAAYcJ/AAAAAAAAAAAAAAAIE/4DAAAAAAAAAAAAAECY8B8AAAAAAAAAAAAAAMKE/wAAAAAAAAAAAAAAECb8BwAAAAAAAAAAAACAMOE/AAAAAAAAAAAAAACECf8BAAAAAAAAAAAAACBM+A8AAAAAAAAAAAAAAGHCfwAAAAAAAAAAAAAACBP+AwAAAAAAAAAAAABAmPAfAAAAAAAAAAAAAADChP8AAAAAAAAAAAAAABAm/AcAAAAAAAAAAAAAgDDhPwAAAAAAAAAAAAAAhAn/AQAAAAAAAAAAAAAgTPgPAAAAAAAAAAAAAABhwn8AAAAAAAAAAAAAAAgT/gMAAAAAAAAAAAAAQJjwHwAAAAAAAAAAAAAAwoT/AAAAAAAAAAAAAAAQJvwHAAAAAAAAAAAAAIAw4T8AAAAAAAAAAAAAAIQJ/wEAAAAAAAAAAAAAIEz4DwAAAAAAAAAAAAAAYcJ/AAAAAAAAAAAAAAAIE/4DAAAAAAAAAAAAAECY8B8AAAAAAAAAAAAAAMKE/wAAAAAAAAAAAAAAECb8BwAAAAAAAAAAAACAMOE/AAAAAAAAAAAAAACECf8BAAAAAAAAAAAAACBM+A8AAAAAAAAAAAAAAGHCfwAAAAAAAAAAAAAACBP+AwAAAAAAAAAAAABAmPAfAAAAAAAAAAAAAADChP8AAAAAAAAAAAAAABAm/AcAAAAAAAAAAAAAgDDhPwAAAAAAAAAAAAAAhAn/AQAAAAAAAAAAAAAgTPgPAAAAAAAAAAAAAABhwn8AAAAAAAAAAAAAAAgT/gMAAAAAAAAAAAAAQJjwHwAAAAAAAAAAAAAAwoT/AAAAAAAAAAAAAAAQJvwHAAAAAAAAAAAAAIAw4T8AAAAAAAAAAAAAAIQJ/wEAAAAAAAAAAAAAIEz4DwAAAAAAAAAAAAAAYcJ/AAAAAAAAAAAAAAAIE/4DAAAAAAAAAAAAAECY8B8AAAAAAAAAAAAAAMKE/wAAAAAAAAAAAAAAECb8BwAAAAAAAAAAAACAMOE/AAAAAAAAAAAAAACECf8BAAAAAAAAAAAAACBM+A8AAAAAAAAAAAAAAGHCfwAAAAAAAAAAAAAACBP+AwAAAAAAAAAAAABAmPAfAAAAAAAAAAAAAADChP8AAAAAAAAAAAAAABAm/AcAAAAAAAAAAAAAgDDhPwAAAAAAAAAAAAAAhAn/AQAAAAAAAAAAAAAgTPgPAAAAAAAAAAAAAABhwn8AAAAAAAAAAAAAAAgT/gMAAAAAAAAAAAAAQJjwHwAAAAAAAAAAAAAAwoT/AAAAAAAAAAAAAAAQJvwHAAAAAAAAAAAAAIAw4T8AAAAAAAAAAAAAAIQdTw8AfrXb309PWJ3vHz9MT1idk5vb6QkAAAAAPBNnjMttpwcAAADAgXr77v30hPXR/QAcJF/8BwAAAAAAAAAAAACAMOE/AAAAAAAAAAAAAACECf8BAAAAAAAAAAAAACBM+A8AAAAAAAAAAAAAAGHCfwAAAAAAAAAAAAAACBP+AwAAAAAAAAAAAABAmPAfAAAAAAAAAAAAAADChP8AAAAAAAAAAAAAABAm/AcAAAAAAAAAAAAAgDDhPwAAAAAAAAAAAAAAhAn/AQAAAAAAAAAAAAAgTPgPAAAAAAAAAAAAAABhwn8AAAAAAAAAAAAAAAgT/gMAAAAAAAAAAAAAQJjwHwAAAAAAAAAAAAAAwoT/AAAAAAAAAAAAAAAQJvwHAAAAAAAAAAAAAIAw4T8AAAAAAAAAAAAAAIQJ/wEAAAAAAAAAAAAAIEz4DwAAAAAAAAAAAAAAYcJ/AAAAAAAAAAAAAAAIE/4DAAAAAAAAAAAAAECY8B8AAAAAAAAAAAAAAMKE/wAAAAAAAAAAAAAAECb8BwAAAAAAAAAAAACAMOE/AAAAAAAAAAAAAACECf8BAAAAAAAAAAAAACBM+A8AAAAAAAAAAAAAAGHCfwAAAAAAAAAAAAAACBP+AwAAAAAAAAAAAABAmPAfAAAAAAAAAAAAAADChP8AAAAAAAAAAAAAABAm/AcAAAAAAAAAAAAAgDDhPwAAAAAAAAAAAAAAhAn/AQAAAAAAAAAAAAAgTPgPAAAAAAAAAAAAAABhwn8AAAAAAAAAAAAAAAgT/gMAAAAAAAAAAAAAQJjwHwAAAAAAAAAAAAAAwoT/AAAAAAAAAAAAAAAQJvwHAAAAAAAAAAAAAIAw4T8AAAAAAAAAAAAAAIQJ/wEAAAAAAAAAAAAAIEz4DwAAAAAAAAAAAAAAYcJ/AAAAAAAAAAAAAAAIE/4DAAAAAAAAAAAAAECY8B8AAAAAAAAAAAAAAMKE/wAAAAAAAAAAAAAAECb8BwAAAAAAAAAAAACAMOE/AAAAAAAAAAAAAACECf8BAAAAAAAAAAAAACBM+A8AAAAAAAAAAAAAAGHCfwAAAAAAAAAAAAAACBP+AwAAAAAAAAAAAABAmPAfAAAAAAAAAAAAAADChP8AAAAAAAAAAAAAABAm/AcAAAAAAAAAAAAAgDDhPwAAAAAAAAAAAAAAhAn/AQAAAAAAAAAAAAAgTPgPAAAAAAAAAAAAAABhwn8AAAAAAAAAAAAAAAgT/gMAAAAAAAAAAAAAQJjwHwAAAAAAAAAAAAAAwoT/AAAAAAAAAAAAAAAQJvwHAAAAAAAAAAAAAIAw4T8AAAAAAAAAAAAAAIQJ/wEAAAAAAAAAAAAAIEz4DwAAAAAAAAAAAAAAYcJ/AAAAAAAAAAAAAAAIE/4DAAAAAAAAAAAAAECY8B8AAAAAAAAAAAAAAMKE/wAAAAAAAAAAAAAAECb8BwAAAAAAAAAAAACAMOE/AAAAAAAAAAAAAACECf8BAAAAAAAAAAAAACBM+A8AAAAAAAAAAAAAAGHCfwAAAAAAAAAAAAAACBP+AwAAAAAAAAAAAABAmPAfAAAAAAAAAAAAAADChP8AAAAAAAAAAAAAABAm/AcAAAAAAAAAAAAAgDDhPwAAAAAAAAAAAAAAhAn/AQAAAAAAAAAAAAAgTPgPAAAAAAAAAAAAAABhwn8AAAAAAAAAAAAAAAgT/gMAAAAAAAAAAAAAQJjwHwAAAAAAAAAAAAAAwoT/AAAAAAAAAAAAAAAQJvwHAAAAAAAAAAAAAIAw4T8AAAAAAAAAAAAAAIQJ/wEAAAAAAAAAAAAAIEz4DwAAAAAAAAAAAAAAYcJ/AAAAAAAAAAAAAAAIE/4DAAAAAAAAAAAAAECY8B8AAAAAAAAAAAAAAMKE/wAAAAAAAAAAAAAAECb8BwAAAAAAAAAAAACAMOE/AAAAAAAAAAAAAACECf8BAAAAAAAAAAAAACBM+A8AAAAAAAAAAAAAAGHCfwAAAAAAAAAAAAAACBP+AwAAAAAAAAAAAABAmPAfAAAAAAAAAAAAAADChP8AAAAAAAAAAAAAABAm/AcAAAAAAAAAAAAAgDDhPwAAAAAAAAAAAAAAhAn/AQAAAAAAAAAAAAAgTPgPAAAAAAAAAAAAAABhwn8AAAAAAAAAAAAAAAgT/gMAAAAAAAAAAAAAQJjwHwAAAAAAAAAAAAAAwoT/AAAAAAAAAAAAAAAQJvwHAAAAAAAAAAAAAIAw4T8AAAAAAAAAAAAAAIQJ/wEAAAAAAAAAAAAAIEz4DwAAAAAAAAAAAAAAYcJ/AAAAAAAAAAAAAAAIE/4DAAAAAAAAAAAAAECY8B8AAAAAAAAAAAAAAMKE/wAAAAAAAAAAAAAAECb8BwAAAAAAAAAAAACAMOE/AAAAAAAAAAAAAACECf8BAAAAAAAAAAAAACBM+A8AAAAAAAAAAAAAAGHCfwAAAAAAAAAAAAAACBP+AwAAAAAAAAAAAABAmPAfAAAAAAAAAAAAAADChP8AAAAAAAAAAAAAABAm/AcAAAAAAAAAAAAAgDDhPwAAAAAAAAAAAAAAhAn/AQAAAAAAAAAAAAAgTPgPAAAAAAAAAAAAAABhwn8AAAAAAAAAAAAAAAgT/gMAAAAAAAAAAAAAQJjwHwAAAAAAAAAAAAAAwoT/AAAAAAAAAAAAAAAQJvwHAAAAAAAAAAAAAIAw4T8AAAAAAAAAAAAAAIQJ/wEAAAAAAAAAAAAAIEz4DwAAAAAAAAAAAAAAYcJ/AAAAAAAAAAAAAAAIE/4DAAAAAAAAAAAAAECY8B8AAAAAAAAAAAAAAMKE/wAAAAAAAAAAAAAAECb8BwAAAAAAAAAAAACAMOE/AAAAAAAAAAAAAACECf8BAAAAAAAAAAAAACBM+A8AAAAAAAAAAAAAAGHCfwAAAAAAAAAAAAAACBP+AwAAAAAAAAAAAABAmPAfAAAAAAAAAAAAAADChP8AAAAAAAAAAAAAABAm/AcAAAAAAAAAAAAAgDDhPwAAAAAAAAAAAAAAhAn/AQAAAAAAAAAAAAAgTPgPAAAAAAAAAAAAAABhwn8AAAAAAAAAAAAAAAgT/gMAAAAAAAAAAAAAQJjwHwAAAAAAAAAAAAAAwoT/AAAAAAAAAAAAAAAQJvwHAAAAAAAAAAAAAIAw4T8AAAAAAAAAAAAAAIQJ/wEAAAAAAAAAAAAAIEz4DwAAAAAAAAAAAAAAYcJ/AAAAAAAAAAAAAAAIE/4DAAAAAAAAAAAAAECY8B8AAAAAAAAAAAAAAMKE/wAAAAAAAAAAAAAAECb8BwAAAAAAAAAAAACAMOE/AAAAAAAAAAAAAACECf8BAAAAAAAAAAAAACBM+A8AAAAAAAAAAAAAAGHCfwAAAAAAAAAAAAAACBP+AwAAAAAAAAAAAABAmPAfAAAAAAAAAAAAAADChP8AAAAAAAAAAAAAABAm/AcAAAAAAAAAAAAAgDDhPwAAAAAAAAAAAAAAhAn/AQAAAAAAAAAAAAAg7Hh6AMBTOLm5nZ4AAHkXm9PpCeuzv5tewAE4e3icngDw3y4359MTAAAAkjwvAcDf6X6gyb0sz81vbDlf/AcAAAAAAAAAAAAAgDDhPwAAAAAAAAAAAAAAhAn/AQAAAAAAAAAAAAAgTPgPAAAAAAAAAAAAAABhwn8AAAAAAAAAAAAAAAgT/gMAAAAAAAAAAAAAQJjwHwAAAAAAAAAAAAAAwoT/AAAAAAAAAAAAAAAQJvwHAAAAAAAAAAAAAIAw4T8AAAAAAAAAAAAAAIQJ/wEAAAAAAAAAAAAAIEz4DwAAAAAAAAAAAAAAYcJ/AAAAAAAAAAAAAAAIE/4DAAAAAAAAAAAAAECY8B8AAAAAAAAAAAAAAMKE/wAAAAAAAAAAAAAAECb8BwAAAAAAAAAAAACAMOE/AAAAAAAAAAAAAACECf8BAAAAAAAAAAAAACBM+A8AAAAAAAAAAAAAAGHCfwAAAAAAAAAAAAAACBP+AwAAAAAAAAAAAABAmPAfAAAAAAAAAAAAAADChP8AAAAAAAAAAAAAABAm/AcAAAAAAAAAAAAAgDDhPwAAAAAAAAAAAAAAhAn/AQAAAAAAAAAAAAAgTPgPAAAAAAAAAAAAAABhwn8AAAAAAAAAAAAAAAgT/gMAAAAAAAAAAAAAQJjwHwAAAAAAAAAAAAAAwoT/AAAAAAAAAAAAAAAQJvwHAAAAAAAAAAAAAIAw4T8AAAAAAAAAAAAAAIQJ/wEAAAAAAAAAAAAAIEz4DwAAAAAAAAAAAAAAYcJ/AAAAAAAAAAAAAAAIE/4DAAAAAAAAAAAAAECY8B8AAAAAAAAAAAAAAMKE/wAAAAAAAAAAAAAAECb8BwAAAAAAAAAAAACAMOE/AAAAAAAAAAAAAACECf8BAAAAAAAAAAAAACBM+A8AAAAAAAAAAAAAAGHCfwAAAAAAAAAAAAAACBP+AwAAAAAAAAAAAABAmPAfAAAAAAAAAAAAAADChP8AAAAAAAAAAAAAABAm/AcAAAAAAAAAAAAAgDDhPwAAAAAAAAAAAAAAhAn/AQAAAAAAAAAAAAAgTPgPAAAAAAAAAAAAAABhwn8AAAAAAAAAAAAAAAgT/gMAAAAAAAAAAAAAQJjwHwAAAAAAAAAAAAAAwoT/AAAAAAAAAAAAAAAQJvwHAAAAAAAAAAAAAIAw4T8AAAAAAAAAAAAAAIQJ/wEAAAAAAAAAAAAAIEz4DwAAAAAAAAAAAAAAYcJ/AAAAAAAAAAAAAAAIE/4DAAAAAAAAAAAAAECY8B8AAAAAAAAAAAAAAMKE/wAAAAAAAAAAAAAAECb8BwAAAAAAAAAAAACAMOE/AAAAAAAAAAAAAACECf8BAAAAAAAAAAAAACBM+A8AAAAAAAAAAAAAAGHCfwAAAAAAAAAAAAAACBP+AwAAAAAAAAAAAABAmPAfAAAAAAAAAAAAAADChP8AAAAAAAAAAAAAABAm/AcAAAAAAAAAAAAAgDDhPwAAAAAAAAAAAAAAhAn/AQAAAAAAAAAAAAAgTPgPAAAAAAAAAAAAAABhwn8AAAAAAAAAAAAAAAgT/gMAAAAAAAAAAAAAQJjwHwAAAAAAAAAAAAAAwoT/AAAAAAAAAAAAAAAQJvwHAAAAAAAAAAAAAIAw4T8AAAAAAAAAAAAAAIQJ/wEAAAAAAAAAAAAAIEz4DwAAAAAAAAAAAAAAYcJ/AAAAAAAAAAAAAAAIE/4DAAAAAAAAAAAAAECY8B8AAAAAAAAAAAAAAMKE/wAAAAAAAAAAAAAAECb8BwAAAAAAAAAAAACAMOE/AAAAAAAAAAAAAACECf8BAAAAAAAAAAAAACBM+A8AAAAAAAAAAAAAAGHCfwAAAAAAAAAAAAAACBP+AwAAAAAAAAAAAABAmPAfAAAAAAAAAAAAAADChP8AAAAAAAAAAAAAABAm/AcAAAAAAAAAAAAAgDDhPwAAAAAAAAAAAAAAhAn/AQAAAAAAAAAAAAAgTPgPAAAAAAAAAAAAAABhwn8AAAAAAAAAAAAAAAgT/gMAAAAAAAAAAAAAQJjwHwAAAAAAAAAAAAAAwoT/AAAAAAAAAAAAAAAQJvwHAAAAAAAAAAAAAIAw4T8AAAAAAAAAAAAAAIQJ/wEAAAAAAAAAAAAAIEz4DwAAAAAAAAAAAAAAYcJ/AAAAAAAAAAAAAAAIE/4DAAAAAAAAAAAAAECY8B8AAAAAAAAAAAAAAMKE/wAAAAAAAAAAAAAAECb8BwAAAAAAAAAAAACAMOE/AAAAAAAAAAAAAACECf8BAAAAAAAAAAAAACBM+A8AAAAAAAAAAAAAAGHCfwAAAAAAAAAAAAAACBP+AwAAAAAAAAAAAABAmPAfAAAAAAAAAAAAAADChP8AAAAAAAAAAAAAABAm/AcAAAAAAAAAAAAAgDDhPwAAAAAAAAAAAAAAhAn/AQAAAAAAAAAAAAAgTPgPAAAAAAAAAAAAAABhwn8AAAAAAAAAAAAAAAgT/gMAAAAAAAAAAAAAQJjwHwAAAAAAAAAAAAAAwoT/AAAAAAAAAAAAAAAQJvwHAAAAAAAAAAAAAIAw4T8AAAAAAAAAAAAAAIQJ/wEAAAAAAAAAAAAAIEz4DwAAAAAAAAAAAAAAYcJ/AAAAAAAAAAAAAAAIE/4DAAAAAAAAAAAAAECY8B8AAAAAAAAAAAAAAMKE/wAAAAAAAAAAAAAAECb8BwAAAAAAAAAAAACAMOE/AAAAAAAAAAAAAACECf8BAIAf7dqxAAAAAMAgf+tp7CiOAAAAAAAAAACAMfEfAAAAAAAAAAAAAADGxH8AAAAAAAAAAAAAABgT/wEAAAAAAAAAAAAAYEz8BwAAAAAAAAAAAACAMfEfAAAAAAAAAAAAAADGxH8AAAAAAAAAAAAAABgT/wEAAAAAAAAAAAAAYEz8BwAAAAAAAAAAAACAMfEfAAAAAAAAAAAAAADGxH8AAAAAAAAAAAAAABgT/wEAAAAAAAAAAAAAYEz8BwAAAAAAAAAAAACAMfEfAAAAAAAAAAAAAADGxH8AAAAAAAAAAAAAABgT/wEAAAAAAAAAAAAAYEz8BwAAAAAAAAAAAACAMfEfAAAAAAAAAAAAAADGxH8AAAAAAAAAAAAAABgT/wEAAAAAAAAAAAAAYEz8BwAAAAAAAAAAAACAMfEfAAAAAAAAAAAAAADGxH8AAAAAAAAAAAAAABgT/wEAAAAAAAAAAAAAYEz8BwAAAAAAAAAAAACAMfEfAAAAAAAAAAAAAADGxH8AAAAAAAAAAAAAABgT/wEAAAAAAAAAAAAAYEz8BwAAAAAAAAAAAACAMfEfAAAAAAAAAAAAAADGxH8AAAAAAAAAAAAAABgT/wEAAAAAAAAAAAAAYEz8BwAAAAAAAAAAAACAMfEfAAAAAAAAAAAAAADGxH8AAAAAAAAAAAAAABgT/wEAAAAAAAAAAAAAYEz8BwAAAAAAAAAAAACAMfEfAAAAAAAAAAAAAADGxH8AAAAAAAAAAAAAABgT/wEAAAAAAAAAAAAAYEz8BwAAAAAAAAAAAACAsQCrZ0WR2HgloAAAAABJRU5ErkJggg==" id="image671a2e4ccb" transform="scale(1 -1) translate(0 -144.2)" x="92.886563" y="-33.639625" width="614" height="144.2"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m36d722fc1f" d="M 0 0 
+L 0 3.5 
+" style="stroke: #425964; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m36d722fc1f" x="123.576563" y="177.839625" style="fill: #425964; stroke: #425964; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="fill: #425964; font: 10px 'Arial'; text-anchor: middle" x="123.576563" y="191.997438" transform="rotate(-0 123.576563 191.997438)">P11</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m36d722fc1f" x="184.956563" y="177.839625" style="fill: #425964; stroke: #425964; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="fill: #425964; font: 10px 'Arial'; text-anchor: middle" x="184.956563" y="191.997438" transform="rotate(-0 184.956563 191.997438)">P12</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m36d722fc1f" x="246.336563" y="177.839625" style="fill: #425964; stroke: #425964; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="fill: #425964; font: 10px 'Arial'; text-anchor: middle" x="246.336563" y="191.997438" transform="rotate(-0 246.336563 191.997438)">P13</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m36d722fc1f" x="307.716563" y="177.839625" style="fill: #425964; stroke: #425964; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="fill: #425964; font: 10px 'Arial'; text-anchor: middle" x="307.716563" y="191.997438" transform="rotate(-0 307.716563 191.997438)">P14</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m36d722fc1f" x="369.096563" y="177.839625" style="fill: #425964; stroke: #425964; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="fill: #425964; font: 10px 'Arial'; text-anchor: middle" x="369.096563" y="191.997438" transform="rotate(-0 369.096563 191.997438)">P15</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m36d722fc1f" x="430.476563" y="177.839625" style="fill: #425964; stroke: #425964; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="fill: #425964; font: 10px 'Arial'; text-anchor: middle" x="430.476563" y="191.997438" transform="rotate(-0 430.476563 191.997438)">P16</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#m36d722fc1f" x="491.856563" y="177.839625" style="fill: #425964; stroke: #425964; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="fill: #425964; font: 10px 'Arial'; text-anchor: middle" x="491.856563" y="191.997438" transform="rotate(-0 491.856563 191.997438)">P17</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m36d722fc1f" x="553.236563" y="177.839625" style="fill: #425964; stroke: #425964; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="fill: #425964; font: 10px 'Arial'; text-anchor: middle" x="553.236563" y="191.997438" transform="rotate(-0 553.236563 191.997438)">P18</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#m36d722fc1f" x="614.616563" y="177.839625" style="fill: #425964; stroke: #425964; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="fill: #425964; font: 10px 'Arial'; text-anchor: middle" x="614.616563" y="191.997438" transform="rotate(-0 614.616563 191.997438)">P19</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m36d722fc1f" x="675.996563" y="177.839625" style="fill: #425964; stroke: #425964; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="fill: #425964; font: 10px 'Arial'; text-anchor: middle" x="675.996563" y="191.997438" transform="rotate(-0 675.996563 191.997438)">P20</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_11"/>
+     <g id="text_11">
+      <text style="fill: #425964; font: 10px 'Arial'; text-anchor: end" x="89.386563" y="55.292531" transform="rotate(-0 89.386563 55.292531)">Baseline</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_12"/>
+     <g id="text_12">
+      <text style="fill: #425964; font: 10px 'Arial'; text-anchor: end" x="89.386563" y="91.328531" transform="rotate(-0 89.386563 91.328531)">Retrieval</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_13"/>
+     <g id="text_13">
+      <text style="fill: #425964; font: 10px 'Arial'; text-anchor: end" x="89.386563" y="127.364531" transform="rotate(-0 89.386563 127.364531)">Retrieval + graph</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_14"/>
+     <g id="text_14">
+      <text style="fill: #425964; font: 10px 'Arial'; text-anchor: end" x="89.386563" y="163.400531" transform="rotate(-0 89.386563 163.400531)">Full</text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_15">
+    <path d="M 154.266563 177.839625 
+L 154.266563 33.695625 
+" clip-path="url(#p72dc8d1c5a)" style="fill: none; stroke: #ffffff; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_16">
+    <path d="M 215.646563 177.839625 
+L 215.646563 33.695625 
+" clip-path="url(#p72dc8d1c5a)" style="fill: none; stroke: #ffffff; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_17">
+    <path d="M 277.026563 177.839625 
+L 277.026563 33.695625 
+" clip-path="url(#p72dc8d1c5a)" style="fill: none; stroke: #ffffff; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_18">
+    <path d="M 338.406563 177.839625 
+L 338.406563 33.695625 
+" clip-path="url(#p72dc8d1c5a)" style="fill: none; stroke: #ffffff; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_19">
+    <path d="M 399.786563 177.839625 
+L 399.786563 33.695625 
+" clip-path="url(#p72dc8d1c5a)" style="fill: none; stroke: #ffffff; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_20">
+    <path d="M 461.166563 177.839625 
+L 461.166563 33.695625 
+" clip-path="url(#p72dc8d1c5a)" style="fill: none; stroke: #ffffff; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_21">
+    <path d="M 522.546563 177.839625 
+L 522.546563 33.695625 
+" clip-path="url(#p72dc8d1c5a)" style="fill: none; stroke: #ffffff; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_22">
+    <path d="M 583.926563 177.839625 
+L 583.926563 33.695625 
+" clip-path="url(#p72dc8d1c5a)" style="fill: none; stroke: #ffffff; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_23">
+    <path d="M 645.306563 177.839625 
+L 645.306563 33.695625 
+" clip-path="url(#p72dc8d1c5a)" style="fill: none; stroke: #ffffff; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 92.886563 177.839625 
+L 706.686563 177.839625 
+" style="fill: none; stroke: #a7b7bc; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_15">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="100.559063" y="53.78175" transform="rotate(-0 100.559063 53.78175)">5</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="115.904063" y="53.78175" transform="rotate(-0 115.904063 53.78175)">5</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="131.249063" y="53.78175" transform="rotate(-0 131.249063 53.78175)">5</text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="146.594063" y="53.78175" transform="rotate(-0 146.594063 53.78175)">5</text>
+   </g>
+   <g id="text_19">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="161.939063" y="53.78175" transform="rotate(-0 161.939063 53.78175)">5</text>
+   </g>
+   <g id="text_20">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="177.284063" y="53.78175" transform="rotate(-0 177.284063 53.78175)">5</text>
+   </g>
+   <g id="text_21">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="192.629063" y="53.78175" transform="rotate(-0 192.629063 53.78175)">5</text>
+   </g>
+   <g id="text_22">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="207.974063" y="53.78175" transform="rotate(-0 207.974063 53.78175)">5</text>
+   </g>
+   <g id="text_23">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="223.319063" y="53.78175" transform="rotate(-0 223.319063 53.78175)">5</text>
+   </g>
+   <g id="text_24">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="238.664063" y="53.78175" transform="rotate(-0 238.664063 53.78175)">5</text>
+   </g>
+   <g id="text_25">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="254.009063" y="53.78175" transform="rotate(-0 254.009063 53.78175)">4</text>
+   </g>
+   <g id="text_26">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="269.354063" y="53.78175" transform="rotate(-0 269.354063 53.78175)">0</text>
+   </g>
+   <g id="text_27">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="284.699063" y="53.78175" transform="rotate(-0 284.699063 53.78175)">5</text>
+   </g>
+   <g id="text_28">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="300.044063" y="53.78175" transform="rotate(-0 300.044063 53.78175)">5</text>
+   </g>
+   <g id="text_29">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="315.389063" y="53.78175" transform="rotate(-0 315.389063 53.78175)">5</text>
+   </g>
+   <g id="text_30">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="330.734063" y="53.78175" transform="rotate(-0 330.734063 53.78175)">5</text>
+   </g>
+   <g id="text_31">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="346.079063" y="53.78175" transform="rotate(-0 346.079063 53.78175)">5</text>
+   </g>
+   <g id="text_32">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="361.424063" y="53.78175" transform="rotate(-0 361.424063 53.78175)">5</text>
+   </g>
+   <g id="text_33">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="376.769063" y="53.78175" transform="rotate(-0 376.769063 53.78175)">5</text>
+   </g>
+   <g id="text_34">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="392.114063" y="53.78175" transform="rotate(-0 392.114063 53.78175)">5</text>
+   </g>
+   <g id="text_35">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="407.459063" y="53.78175" transform="rotate(-0 407.459063 53.78175)">5</text>
+   </g>
+   <g id="text_36">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="422.804063" y="53.78175" transform="rotate(-0 422.804063 53.78175)">0</text>
+   </g>
+   <g id="text_37">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="438.149063" y="53.78175" transform="rotate(-0 438.149063 53.78175)">5</text>
+   </g>
+   <g id="text_38">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="453.494063" y="53.78175" transform="rotate(-0 453.494063 53.78175)">5</text>
+   </g>
+   <g id="text_39">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="468.839063" y="53.78175" transform="rotate(-0 468.839063 53.78175)">5</text>
+   </g>
+   <g id="text_40">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="484.184063" y="53.78175" transform="rotate(-0 484.184063 53.78175)">5</text>
+   </g>
+   <g id="text_41">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="499.529063" y="53.78175" transform="rotate(-0 499.529063 53.78175)">5</text>
+   </g>
+   <g id="text_42">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="514.874063" y="53.78175" transform="rotate(-0 514.874063 53.78175)">5</text>
+   </g>
+   <g id="text_43">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="530.219063" y="53.78175" transform="rotate(-0 530.219063 53.78175)">5</text>
+   </g>
+   <g id="text_44">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="545.564063" y="53.78175" transform="rotate(-0 545.564063 53.78175)">5</text>
+   </g>
+   <g id="text_45">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="560.909063" y="53.78175" transform="rotate(-0 560.909063 53.78175)">5</text>
+   </g>
+   <g id="text_46">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="576.254063" y="53.78175" transform="rotate(-0 576.254063 53.78175)">0</text>
+   </g>
+   <g id="text_47">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="591.599063" y="53.78175" transform="rotate(-0 591.599063 53.78175)">5</text>
+   </g>
+   <g id="text_48">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="606.944063" y="53.78175" transform="rotate(-0 606.944063 53.78175)">5</text>
+   </g>
+   <g id="text_49">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="622.289063" y="53.78175" transform="rotate(-0 622.289063 53.78175)">5</text>
+   </g>
+   <g id="text_50">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="637.634063" y="53.78175" transform="rotate(-0 637.634063 53.78175)">5</text>
+   </g>
+   <g id="text_51">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="652.979063" y="53.78175" transform="rotate(-0 652.979063 53.78175)">5</text>
+   </g>
+   <g id="text_52">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="668.324063" y="53.78175" transform="rotate(-0 668.324063 53.78175)">5</text>
+   </g>
+   <g id="text_53">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="683.669063" y="53.78175" transform="rotate(-0 683.669063 53.78175)">5</text>
+   </g>
+   <g id="text_54">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="699.014063" y="53.78175" transform="rotate(-0 699.014063 53.78175)">5</text>
+   </g>
+   <g id="text_55">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="100.559063" y="89.81775" transform="rotate(-0 100.559063 89.81775)">5</text>
+   </g>
+   <g id="text_56">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="115.904063" y="89.81775" transform="rotate(-0 115.904063 89.81775)">5</text>
+   </g>
+   <g id="text_57">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="131.249063" y="89.81775" transform="rotate(-0 131.249063 89.81775)">5</text>
+   </g>
+   <g id="text_58">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="146.594063" y="89.81775" transform="rotate(-0 146.594063 89.81775)">5</text>
+   </g>
+   <g id="text_59">
+    <text style="fill: #132d39; font: 8px 'Arial'; text-anchor: middle" x="161.939063" y="89.81775" transform="rotate(-0 161.939063 89.81775)">2</text>
+   </g>
+   <g id="text_60">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="177.284063" y="89.81775" transform="rotate(-0 177.284063 89.81775)">5</text>
+   </g>
+   <g id="text_61">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="192.629063" y="89.81775" transform="rotate(-0 192.629063 89.81775)">5</text>
+   </g>
+   <g id="text_62">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="207.974063" y="89.81775" transform="rotate(-0 207.974063 89.81775)">5</text>
+   </g>
+   <g id="text_63">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="223.319063" y="89.81775" transform="rotate(-0 223.319063 89.81775)">5</text>
+   </g>
+   <g id="text_64">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="238.664063" y="89.81775" transform="rotate(-0 238.664063 89.81775)">5</text>
+   </g>
+   <g id="text_65">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="254.009063" y="89.81775" transform="rotate(-0 254.009063 89.81775)">5</text>
+   </g>
+   <g id="text_66">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="269.354063" y="89.81775" transform="rotate(-0 269.354063 89.81775)">0</text>
+   </g>
+   <g id="text_67">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="284.699063" y="89.81775" transform="rotate(-0 284.699063 89.81775)">5</text>
+   </g>
+   <g id="text_68">
+    <text style="fill: #132d39; font: 8px 'Arial'; text-anchor: middle" x="300.044063" y="89.81775" transform="rotate(-0 300.044063 89.81775)">1</text>
+   </g>
+   <g id="text_69">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="315.389063" y="89.81775" transform="rotate(-0 315.389063 89.81775)">5</text>
+   </g>
+   <g id="text_70">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="330.734063" y="89.81775" transform="rotate(-0 330.734063 89.81775)">5</text>
+   </g>
+   <g id="text_71">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="346.079063" y="89.81775" transform="rotate(-0 346.079063 89.81775)">5</text>
+   </g>
+   <g id="text_72">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="361.424063" y="89.81775" transform="rotate(-0 361.424063 89.81775)">0</text>
+   </g>
+   <g id="text_73">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="376.769063" y="89.81775" transform="rotate(-0 376.769063 89.81775)">5</text>
+   </g>
+   <g id="text_74">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="392.114063" y="89.81775" transform="rotate(-0 392.114063 89.81775)">5</text>
+   </g>
+   <g id="text_75">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="407.459063" y="89.81775" transform="rotate(-0 407.459063 89.81775)">5</text>
+   </g>
+   <g id="text_76">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="422.804063" y="89.81775" transform="rotate(-0 422.804063 89.81775)">0</text>
+   </g>
+   <g id="text_77">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="438.149063" y="89.81775" transform="rotate(-0 438.149063 89.81775)">5</text>
+   </g>
+   <g id="text_78">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="453.494063" y="89.81775" transform="rotate(-0 453.494063 89.81775)">5</text>
+   </g>
+   <g id="text_79">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="468.839063" y="89.81775" transform="rotate(-0 468.839063 89.81775)">5</text>
+   </g>
+   <g id="text_80">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="484.184063" y="89.81775" transform="rotate(-0 484.184063 89.81775)">5</text>
+   </g>
+   <g id="text_81">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="499.529063" y="89.81775" transform="rotate(-0 499.529063 89.81775)">5</text>
+   </g>
+   <g id="text_82">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="514.874063" y="89.81775" transform="rotate(-0 514.874063 89.81775)">5</text>
+   </g>
+   <g id="text_83">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="530.219063" y="89.81775" transform="rotate(-0 530.219063 89.81775)">0</text>
+   </g>
+   <g id="text_84">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="545.564063" y="89.81775" transform="rotate(-0 545.564063 89.81775)">5</text>
+   </g>
+   <g id="text_85">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="560.909063" y="89.81775" transform="rotate(-0 560.909063 89.81775)">5</text>
+   </g>
+   <g id="text_86">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="576.254063" y="89.81775" transform="rotate(-0 576.254063 89.81775)">0</text>
+   </g>
+   <g id="text_87">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="591.599063" y="89.81775" transform="rotate(-0 591.599063 89.81775)">5</text>
+   </g>
+   <g id="text_88">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="606.944063" y="89.81775" transform="rotate(-0 606.944063 89.81775)">5</text>
+   </g>
+   <g id="text_89">
+    <text style="fill: #132d39; font: 8px 'Arial'; text-anchor: middle" x="622.289063" y="89.81775" transform="rotate(-0 622.289063 89.81775)">2</text>
+   </g>
+   <g id="text_90">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="637.634063" y="89.81775" transform="rotate(-0 637.634063 89.81775)">5</text>
+   </g>
+   <g id="text_91">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="652.979063" y="89.81775" transform="rotate(-0 652.979063 89.81775)">5</text>
+   </g>
+   <g id="text_92">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="668.324063" y="89.81775" transform="rotate(-0 668.324063 89.81775)">0</text>
+   </g>
+   <g id="text_93">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="683.669063" y="89.81775" transform="rotate(-0 683.669063 89.81775)">5</text>
+   </g>
+   <g id="text_94">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="699.014063" y="89.81775" transform="rotate(-0 699.014063 89.81775)">0</text>
+   </g>
+   <g id="text_95">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="100.559063" y="125.85375" transform="rotate(-0 100.559063 125.85375)">5</text>
+   </g>
+   <g id="text_96">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="115.904063" y="125.85375" transform="rotate(-0 115.904063 125.85375)">5</text>
+   </g>
+   <g id="text_97">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="131.249063" y="125.85375" transform="rotate(-0 131.249063 125.85375)">5</text>
+   </g>
+   <g id="text_98">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="146.594063" y="125.85375" transform="rotate(-0 146.594063 125.85375)">4</text>
+   </g>
+   <g id="text_99">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="161.939063" y="125.85375" transform="rotate(-0 161.939063 125.85375)">5</text>
+   </g>
+   <g id="text_100">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="177.284063" y="125.85375" transform="rotate(-0 177.284063 125.85375)">5</text>
+   </g>
+   <g id="text_101">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="192.629063" y="125.85375" transform="rotate(-0 192.629063 125.85375)">5</text>
+   </g>
+   <g id="text_102">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="207.974063" y="125.85375" transform="rotate(-0 207.974063 125.85375)">5</text>
+   </g>
+   <g id="text_103">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="223.319063" y="125.85375" transform="rotate(-0 223.319063 125.85375)">5</text>
+   </g>
+   <g id="text_104">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="238.664063" y="125.85375" transform="rotate(-0 238.664063 125.85375)">5</text>
+   </g>
+   <g id="text_105">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="254.009063" y="125.85375" transform="rotate(-0 254.009063 125.85375)">5</text>
+   </g>
+   <g id="text_106">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="269.354063" y="125.85375" transform="rotate(-0 269.354063 125.85375)">0</text>
+   </g>
+   <g id="text_107">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="284.699063" y="125.85375" transform="rotate(-0 284.699063 125.85375)">5</text>
+   </g>
+   <g id="text_108">
+    <text style="fill: #132d39; font: 8px 'Arial'; text-anchor: middle" x="300.044063" y="125.85375" transform="rotate(-0 300.044063 125.85375)">1</text>
+   </g>
+   <g id="text_109">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="315.389063" y="125.85375" transform="rotate(-0 315.389063 125.85375)">5</text>
+   </g>
+   <g id="text_110">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="330.734063" y="125.85375" transform="rotate(-0 330.734063 125.85375)">5</text>
+   </g>
+   <g id="text_111">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="346.079063" y="125.85375" transform="rotate(-0 346.079063 125.85375)">5</text>
+   </g>
+   <g id="text_112">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="361.424063" y="125.85375" transform="rotate(-0 361.424063 125.85375)">0</text>
+   </g>
+   <g id="text_113">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="376.769063" y="125.85375" transform="rotate(-0 376.769063 125.85375)">5</text>
+   </g>
+   <g id="text_114">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="392.114063" y="125.85375" transform="rotate(-0 392.114063 125.85375)">5</text>
+   </g>
+   <g id="text_115">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="407.459063" y="125.85375" transform="rotate(-0 407.459063 125.85375)">4</text>
+   </g>
+   <g id="text_116">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="422.804063" y="125.85375" transform="rotate(-0 422.804063 125.85375)">0</text>
+   </g>
+   <g id="text_117">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="438.149063" y="125.85375" transform="rotate(-0 438.149063 125.85375)">5</text>
+   </g>
+   <g id="text_118">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="453.494063" y="125.85375" transform="rotate(-0 453.494063 125.85375)">5</text>
+   </g>
+   <g id="text_119">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="468.839063" y="125.85375" transform="rotate(-0 468.839063 125.85375)">5</text>
+   </g>
+   <g id="text_120">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="484.184063" y="125.85375" transform="rotate(-0 484.184063 125.85375)">5</text>
+   </g>
+   <g id="text_121">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="499.529063" y="125.85375" transform="rotate(-0 499.529063 125.85375)">5</text>
+   </g>
+   <g id="text_122">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="514.874063" y="125.85375" transform="rotate(-0 514.874063 125.85375)">5</text>
+   </g>
+   <g id="text_123">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="530.219063" y="125.85375" transform="rotate(-0 530.219063 125.85375)">0</text>
+   </g>
+   <g id="text_124">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="545.564063" y="125.85375" transform="rotate(-0 545.564063 125.85375)">5</text>
+   </g>
+   <g id="text_125">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="560.909063" y="125.85375" transform="rotate(-0 560.909063 125.85375)">5</text>
+   </g>
+   <g id="text_126">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="576.254063" y="125.85375" transform="rotate(-0 576.254063 125.85375)">0</text>
+   </g>
+   <g id="text_127">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="591.599063" y="125.85375" transform="rotate(-0 591.599063 125.85375)">5</text>
+   </g>
+   <g id="text_128">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="606.944063" y="125.85375" transform="rotate(-0 606.944063 125.85375)">5</text>
+   </g>
+   <g id="text_129">
+    <text style="fill: #132d39; font: 8px 'Arial'; text-anchor: middle" x="622.289063" y="125.85375" transform="rotate(-0 622.289063 125.85375)">1</text>
+   </g>
+   <g id="text_130">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="637.634063" y="125.85375" transform="rotate(-0 637.634063 125.85375)">5</text>
+   </g>
+   <g id="text_131">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="652.979063" y="125.85375" transform="rotate(-0 652.979063 125.85375)">5</text>
+   </g>
+   <g id="text_132">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="668.324063" y="125.85375" transform="rotate(-0 668.324063 125.85375)">0</text>
+   </g>
+   <g id="text_133">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="683.669063" y="125.85375" transform="rotate(-0 683.669063 125.85375)">5</text>
+   </g>
+   <g id="text_134">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="699.014063" y="125.85375" transform="rotate(-0 699.014063 125.85375)">0</text>
+   </g>
+   <g id="text_135">
+    <text style="fill: #132d39; font: 8px 'Arial'; text-anchor: middle" x="100.559063" y="161.88975" transform="rotate(-0 100.559063 161.88975)">3</text>
+   </g>
+   <g id="text_136">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="115.904063" y="161.88975" transform="rotate(-0 115.904063 161.88975)">5</text>
+   </g>
+   <g id="text_137">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="131.249063" y="161.88975" transform="rotate(-0 131.249063 161.88975)">5</text>
+   </g>
+   <g id="text_138">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="146.594063" y="161.88975" transform="rotate(-0 146.594063 161.88975)">5</text>
+   </g>
+   <g id="text_139">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="161.939063" y="161.88975" transform="rotate(-0 161.939063 161.88975)">5</text>
+   </g>
+   <g id="text_140">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="177.284063" y="161.88975" transform="rotate(-0 177.284063 161.88975)">5</text>
+   </g>
+   <g id="text_141">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="192.629063" y="161.88975" transform="rotate(-0 192.629063 161.88975)">5</text>
+   </g>
+   <g id="text_142">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="207.974063" y="161.88975" transform="rotate(-0 207.974063 161.88975)">5</text>
+   </g>
+   <g id="text_143">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="223.319063" y="161.88975" transform="rotate(-0 223.319063 161.88975)">5</text>
+   </g>
+   <g id="text_144">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="238.664063" y="161.88975" transform="rotate(-0 238.664063 161.88975)">5</text>
+   </g>
+   <g id="text_145">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="254.009063" y="161.88975" transform="rotate(-0 254.009063 161.88975)">4</text>
+   </g>
+   <g id="text_146">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="269.354063" y="161.88975" transform="rotate(-0 269.354063 161.88975)">5</text>
+   </g>
+   <g id="text_147">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="284.699063" y="161.88975" transform="rotate(-0 284.699063 161.88975)">5</text>
+   </g>
+   <g id="text_148">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="300.044063" y="161.88975" transform="rotate(-0 300.044063 161.88975)">5</text>
+   </g>
+   <g id="text_149">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="315.389063" y="161.88975" transform="rotate(-0 315.389063 161.88975)">5</text>
+   </g>
+   <g id="text_150">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="330.734063" y="161.88975" transform="rotate(-0 330.734063 161.88975)">5</text>
+   </g>
+   <g id="text_151">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="346.079063" y="161.88975" transform="rotate(-0 346.079063 161.88975)">5</text>
+   </g>
+   <g id="text_152">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="361.424063" y="161.88975" transform="rotate(-0 361.424063 161.88975)">5</text>
+   </g>
+   <g id="text_153">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="376.769063" y="161.88975" transform="rotate(-0 376.769063 161.88975)">5</text>
+   </g>
+   <g id="text_154">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="392.114063" y="161.88975" transform="rotate(-0 392.114063 161.88975)">5</text>
+   </g>
+   <g id="text_155">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="407.459063" y="161.88975" transform="rotate(-0 407.459063 161.88975)">5</text>
+   </g>
+   <g id="text_156">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="422.804063" y="161.88975" transform="rotate(-0 422.804063 161.88975)">5</text>
+   </g>
+   <g id="text_157">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="438.149063" y="161.88975" transform="rotate(-0 438.149063 161.88975)">5</text>
+   </g>
+   <g id="text_158">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="453.494063" y="161.88975" transform="rotate(-0 453.494063 161.88975)">5</text>
+   </g>
+   <g id="text_159">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="468.839063" y="161.88975" transform="rotate(-0 468.839063 161.88975)">5</text>
+   </g>
+   <g id="text_160">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="484.184063" y="161.88975" transform="rotate(-0 484.184063 161.88975)">5</text>
+   </g>
+   <g id="text_161">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="499.529063" y="161.88975" transform="rotate(-0 499.529063 161.88975)">5</text>
+   </g>
+   <g id="text_162">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="514.874063" y="161.88975" transform="rotate(-0 514.874063 161.88975)">5</text>
+   </g>
+   <g id="text_163">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="530.219063" y="161.88975" transform="rotate(-0 530.219063 161.88975)">5</text>
+   </g>
+   <g id="text_164">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="545.564063" y="161.88975" transform="rotate(-0 545.564063 161.88975)">5</text>
+   </g>
+   <g id="text_165">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="560.909063" y="161.88975" transform="rotate(-0 560.909063 161.88975)">5</text>
+   </g>
+   <g id="text_166">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="576.254063" y="161.88975" transform="rotate(-0 576.254063 161.88975)">0</text>
+   </g>
+   <g id="text_167">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="591.599063" y="161.88975" transform="rotate(-0 591.599063 161.88975)">5</text>
+   </g>
+   <g id="text_168">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="606.944063" y="161.88975" transform="rotate(-0 606.944063 161.88975)">5</text>
+   </g>
+   <g id="text_169">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="622.289063" y="161.88975" transform="rotate(-0 622.289063 161.88975)">5</text>
+   </g>
+   <g id="text_170">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="637.634063" y="161.88975" transform="rotate(-0 637.634063 161.88975)">5</text>
+   </g>
+   <g id="text_171">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="652.979063" y="161.88975" transform="rotate(-0 652.979063 161.88975)">5</text>
+   </g>
+   <g id="text_172">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="668.324063" y="161.88975" transform="rotate(-0 668.324063 161.88975)">4</text>
+   </g>
+   <g id="text_173">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="683.669063" y="161.88975" transform="rotate(-0 683.669063 161.88975)">5</text>
+   </g>
+   <g id="text_174">
+    <text style="fill: #ffffff; font: 8px 'Arial'; text-anchor: middle" x="699.014063" y="161.88975" transform="rotate(-0 699.014063 161.88975)">5</text>
+   </g>
+   <g id="text_175">
+    <text style="fill: #142f40; font: 700 12px 'Arial'; text-anchor: start" x="92.886563" y="21.695625" transform="rotate(-0 92.886563 21.695625)">Correct decisions across five runs   /   Four cases per paper, ordered C01–C04</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p72dc8d1c5a">
+   <rect x="92.886563" y="33.695625" width="613.8" height="144.144"/>
+  </clipPath>
+ </defs>
+</svg>
