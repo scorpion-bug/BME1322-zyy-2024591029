@@ -1,0 +1,7 @@
+**/dermamnist_28.npz
+**/runs/
+**/log.csv
+.venv/
+__pycache__/
+*.pyc
+downloads/

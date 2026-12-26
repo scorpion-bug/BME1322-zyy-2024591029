@@ -1,0 +1,166 @@
+{
+  "split": "test",
+  "normalization": "per-map min-max on native 7×7",
+  "paired_indices": [
+    449,
+    968,
+    1669
+  ],
+  "models": {
+    "cnn": {
+      "examples": [
+        {
+          "index": 449,
+          "group": "correct_high",
+          "truth": "vasc",
+          "predicted": "vasc",
+          "confidence": 0.998888433,
+          "file": "cnn_correct_high_0449.png"
+        },
+        {
+          "index": 1784,
+          "group": "correct_high",
+          "truth": "vasc",
+          "predicted": "vasc",
+          "confidence": 0.9988362193,
+          "file": "cnn_correct_high_1784.png"
+        },
+        {
+          "index": 968,
+          "group": "correct_low",
+          "truth": "mel",
+          "predicted": "mel",
+          "confidence": 0.2381611466,
+          "file": "cnn_correct_low_0968.png"
+        },
+        {
+          "index": 675,
+          "group": "correct_low",
+          "truth": "akiec",
+          "predicted": "akiec",
+          "confidence": 0.2414200753,
+          "file": "cnn_correct_low_0675.png"
+        },
+        {
+          "index": 1669,
+          "group": "incorrect",
+          "truth": "bkl",
+          "predicted": "nv",
+          "confidence": 0.9016352892,
+          "file": "cnn_incorrect_1669.png"
+        },
+        {
+          "index": 1585,
+          "group": "incorrect",
+          "truth": "mel",
+          "predicted": "nv",
+          "confidence": 0.8837766051,
+          "file": "cnn_incorrect_1585.png"
+        }
+      ],
+      "evaluated_indices": [
+        449,
+        675,
+        968,
+        1585,
+        1669,
+        1784
+      ],
+      "max_probability_error_against_csv": 4.7668452518578874e-11,
+      "pre_relu_max_error": 2.9802322387695312e-08,
+      "relu_max_error": 2.9802322387695312e-08,
+      "gradient_max_error": 0.0
+    },
+    "vit": {
+      "examples": [
+        {
+          "index": 797,
+          "group": "correct_high",
+          "truth": "vasc",
+          "predicted": "vasc",
+          "confidence": 0.9285254478,
+          "file": "vit_correct_high_0797.png"
+        },
+        {
+          "index": 707,
+          "group": "correct_high",
+          "truth": "vasc",
+          "predicted": "vasc",
+          "confidence": 0.9282833338,
+          "file": "vit_correct_high_0707.png"
+        },
+        {
+          "index": 45,
+          "group": "correct_low",
+          "truth": "bcc",
+          "predicted": "bcc",
+          "confidence": 0.2452723533,
+          "file": "vit_correct_low_0045.png"
+        },
+        {
+          "index": 98,
+          "group": "correct_low",
+          "truth": "nv",
+          "predicted": "nv",
+          "confidence": 0.2570923865,
+          "file": "vit_correct_low_0098.png"
+        },
+        {
+          "index": 895,
+          "group": "incorrect",
+          "truth": "df",
+          "predicted": "nv",
+          "confidence": 0.9053406119,
+          "file": "vit_incorrect_0895.png"
+        },
+        {
+          "index": 1465,
+          "group": "incorrect",
+          "truth": "mel",
+          "predicted": "nv",
+          "confidence": 0.8936555386,
+          "file": "vit_incorrect_1465.png"
+        }
+      ],
+      "evaluated_indices": [
+        45,
+        98,
+        449,
+        707,
+        797,
+        895,
+        968,
+        1465,
+        1669
+      ],
+      "max_probability_error_against_csv": 1.4903505857200017e-07,
+      "attention_layers": 4,
+      "rollout_row_sum_max_error": 2.980232238769531e-07,
+      "cls_row_max_error": 8.195638656616211e-08
+    }
+  },
+  "gradcam_zero_input": {
+    "target": "vasc",
+    "zero_model_input": {
+      "min": 0.0,
+      "max": 0.04067791998386383,
+      "range": 0.04067791998386383,
+      "near_constant_at_1e-4": false
+    },
+    "black_rgb_input": {
+      "min": 0.0,
+      "max": 0.002991079119965434,
+      "range": 0.002991079119965434,
+      "near_constant_at_1e-4": false
+    },
+    "zero_input_replicate_padding": {
+      "min": 0.028235305100679398,
+      "max": 0.028235308825969696,
+      "range": 3.725290298461914e-09,
+      "near_constant_at_1e-4": true
+    },
+    "pre_relu_max_error": 7.450580596923828e-09,
+    "relu_max_error": 7.450580596923828e-09,
+    "gradient_max_error": 0.0
+  }
+}
